@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": null,
+  "projects": [],
+  "deduplication": {
+    "primary_key": "github_repository_id",
+    "secondary_keys": ["normalized_repository_url", "renamed_or_transferred_repository", "fork_parent_repository_id"]
+  },
+  "license_policy": {
+    "allowed": ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Zlib"],
+    "excluded": ["GPL", "AGPL", "LGPL", "MPL", "NOASSERTION", "UNKNOWN", "NO_LICENSE"],
+    "require_license_text_review": true,
+    "third_party_components_require_separate_review": true
+  }
+}
