@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-11-30",
+  "daily_target": 20,
+  "runs": [
+    {
+      "date": "2026-11-30",
+      "status": "incomplete_pending",
+      "repository": "qwqd025/windows-small-tools-library",
+      "branch": "main",
+      "search_entry_points": [
+        "GitHub repository search"
+      ],
+      "queries": [
+        {
+          "query": "windows desktop utility language:C#",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows WPF utility",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows winforms desktop tool",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 75
+        },
+        {
+          "query": "windows desktop app language:Rust",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows tauri utility desktop",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 45
+        },
+        {
+          "query": "windows desktop app language:Python",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows desktop utility language:Go",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 28
+        },
+        {
+          "query": "windows Qt utility",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 70
+        },
+        {
+          "query": "windows electron desktop utility",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 38
+        },
+        {
+          "query": "windows clipboard tool",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows file organizer desktop",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows image converter desktop",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows PDF tool desktop",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows screenshot recorder desktop",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 50
+        },
+        {
+          "query": "windows system tray tool",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        }
+      ],
+      "search_metrics": {
+        "query_combinations": 15,
+        "pages_read": 30,
+        "search_result_rows": 1206,
+        "group_a_queries": 10,
+        "group_a_rows": 756,
+        "group_a_unique_repository_ids": 744,
+        "group_b_queries": 5,
+        "group_b_rows": 450,
+        "group_b_unique_repository_ids": 448,
+        "global_unique_repository_ids": "unknown_pending_cross_group_merge",
+        "api_errors": 0
+      },
+      "metadata_sample": [
+        {
+          "repository_id": 9255999,
+          "repository": "siddharth96/windows-tweaker",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 73853386,
+          "repository": "JLospinoso/beamgun",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 1213929463,
+          "repository": "Flowdesktech/Snapboard",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 1234401092,
+          "repository": "cornradio/Lightspeed-wpf",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 1042972986,
+          "repository": "rafaelsg-01/soft-scroll",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 1311272501,
+          "repository": "linzifeng07/RightClickGuardian",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 925106891,
+          "repository": "osmanonurkoc/win_new_menu_editor",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 36629487,
+          "repository": "dknipper/GoogleVulnerabiltyScanner",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 134562577,
+          "repository": "yemikudaisi/hot-eject",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 1260760371,
+          "repository": "mojouto3/mojo-file-organizer",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 311386725,
+          "repository": "fupdec/MediaChips",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 2445889,
+          "repository": "jimmyrcom/utilities",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 69867298,
+          "repository": "ONLYOFFICE/DesktopEditors",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 194901823,
+          "repository": "JakubMelka/PDF4QT",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 152525638,
+          "repository": "kapoorlakshya/screen-recorder",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 92015308,
+          "repository": "guoming0000/BatchRunTrayTool",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 52207904,
+          "repository": "equalsraf/win32yank",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 164143568,
+          "repository": "hirenchauhan2/wallpaper",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 630300322,
+          "repository": "stknohg/ec2rdp",
+          "status": "pending_verification"
+        },
+        {
+          "repository_id": 452381426,
+          "repository": "fosslife/devtools-x",
+          "status": "pending_verification"
+        }
+      ],
+      "verification_metrics": {
+        "metadata_lookups": 20,
+        "windows_evidence_passed": 0,
+        "license_texts_read": 0,
+        "primary_license_passed": 0,
+        "third_party_license_passed": 0,
+        "historical_duplicates_confirmed": 0,
+        "forks_excluded": 0,
+        "license_excluded": 0,
+        "windows_mismatch_excluded": 0,
+        "other_excluded": 0,
+        "pending_verification": "at_least_20"
+      },
+      "write_metrics": {
+        "projects_added": 0,
+        "target_gap": 20,
+        "projects_json_changed": false,
+        "projects_csv_changed": false,
+        "readme_changed": true,
+        "report_changed": true,
+        "search_history_created": true
+      },
+      "next_actions": [
+        "globally merge all repository IDs across query batches",
+        "compare candidate IDs and normalized URLs against full history",
+        "continue discovery across additional Windows desktop utility categories and topics",
+        "read candidate README, LICENSE original text, manifests, lockfiles, assets/model/font license sources and Windows build evidence",
+        "audit third-party dependency trees before acceptance",
+        "continue until at least 20 fully verified projects are appended or objectively documented execution constraints prevent continuation"
+      ]
+    }
+  ]
+}
