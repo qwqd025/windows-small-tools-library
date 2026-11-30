@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "daily_target": 20,
   "runs": [
     {
@@ -671,6 +671,195 @@
           "index.html"
         ]
       }
+    },
+    {
+      "date": "2026-12-01",
+      "status": "blocked_by_explicit_repository_access_boundary",
+      "repository": "qwqd025/windows-small-tools-library",
+      "repository_id": 1477994725,
+      "branch": "main",
+      "repository_gate": {
+        "owner": "qwqd025",
+        "visibility": "public",
+        "default_branch": "main",
+        "connected_account": "qwqd025",
+        "push": true,
+        "admin": true,
+        "passed": true
+      },
+      "files_read": [
+        "README.md",
+        "data/projects.json",
+        "data/projects.csv",
+        "data/search_history.json",
+        "reports/2026-11-30.md",
+        "index.html",
+        "dashboard/index.html"
+      ],
+      "search_entry_points": [],
+      "queries": [],
+      "search_metrics": {
+        "new_queries_executed": 0,
+        "new_pages_read": 0,
+        "new_search_result_rows": 0,
+        "external_repository_reads": 0,
+        "archive_projects_before_run": 20,
+        "archive_repository_ids_unique": true
+      },
+      "resumed_candidate_pool": {
+        "count": 20,
+        "candidates": [
+          {
+            "repository_id": 9255999,
+            "repository": "siddharth96/windows-tweaker",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 73853386,
+            "repository": "JLospinoso/beamgun",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 1213929463,
+            "repository": "Flowdesktech/Snapboard",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 1234401092,
+            "repository": "cornradio/Lightspeed-wpf",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 1042972986,
+            "repository": "rafaelsg-01/soft-scroll",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 1311272501,
+            "repository": "linzifeng07/RightClickGuardian",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 925106891,
+            "repository": "osmanonurkoc/win_new_menu_editor",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 36629487,
+            "repository": "dknipper/GoogleVulnerabiltyScanner",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 134562577,
+            "repository": "yemikudaisi/hot-eject",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 1260760371,
+            "repository": "mojouto3/mojo-file-organizer",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 311386725,
+            "repository": "fupdec/MediaChips",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 2445889,
+            "repository": "jimmyrcom/utilities",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 69867298,
+            "repository": "ONLYOFFICE/DesktopEditors",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 194901823,
+            "repository": "JakubMelka/PDF4QT",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 152525638,
+            "repository": "kapoorlakshya/screen-recorder",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 92015308,
+            "repository": "guoming0000/BatchRunTrayTool",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 52207904,
+            "repository": "equalsraf/win32yank",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 164143568,
+            "repository": "hirenchauhan2/wallpaper",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 630300322,
+            "repository": "stknohg/ec2rdp",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          },
+          {
+            "repository_id": 452381426,
+            "repository": "fosslife/devtools-x",
+            "status": "pending_verification",
+            "source_date": "2026-11-30"
+          }
+        ]
+      },
+      "verification_metrics": {
+        "candidate_repositories_read": 0,
+        "windows_evidence_checked": 0,
+        "primary_license_texts_read": 0,
+        "primary_license_passed": 0,
+        "third_party_normal": 0,
+        "third_party_review_needed": 0,
+        "conflict_found": 0,
+        "duplicates_checked": 0,
+        "excluded": 0,
+        "pending_verification": 20
+      },
+      "write_metrics": {
+        "projects_added": 0,
+        "target": 20,
+        "target_gap": 20,
+        "projects_json_changed": false,
+        "projects_csv_changed": false,
+        "search_history_updated": true,
+        "report_created": true,
+        "readme_updated": true
+      },
+      "blocker": "本轮严格遵守“只允许读取/写入指定档案仓库，严禁读取任何其他仓库”的边界。核验新候选必须读取候选仓库 README、Windows 证据和 LICENSE 原文；在该边界未明确允许对候选仓库进行只读核验前，不能安全开展外部候选检索/读取，因此没有把未经核验的候选写入主表。",
+      "next_actions": [
+        "保留上一轮遗留的20个待核验候选，按 repository ID 继续排队",
+        "需明确是否允许仅只读访问候选项目公开仓库的 README、Windows 构建证据和 LICENSE 原文；不允许写入候选仓库",
+        "获得明确范围后先核验遗留候选，再扩展新领域与查询并持续翻页，直到实际新增20个或出现客观执行限制"
+      ],
+      "write_status": "pending_readback"
     }
   ]
 }
