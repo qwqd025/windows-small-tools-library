@@ -131,12 +131,92 @@
             2
           ],
           "result_rows": 100
+        },
+        {
+          "query": "windows OCR desktop app",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 100
+        },
+        {
+          "query": "windows batch rename desktop tool",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 14
+        },
+        {
+          "query": "windows file checksum desktop utility",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 4
+        },
+        {
+          "query": "windows archive compression desktop utility",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 2
+        },
+        {
+          "query": "windows backup sync desktop app",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 18
+        },
+        {
+          "query": "windows disk analyzer desktop",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 32
+        },
+        {
+          "query": "windows network diagnostic desktop tool",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 23
+        },
+        {
+          "query": "windows window manager utility desktop",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 93
+        },
+        {
+          "query": "windows desktop automation GUI tool",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 27
+        },
+        {
+          "query": "windows developer helper desktop utility",
+          "pages": [
+            1,
+            2
+          ],
+          "result_rows": 9
         }
       ],
       "search_metrics": {
-        "query_combinations": 15,
-        "pages_read": 30,
-        "search_result_rows": 1206,
+        "query_combinations": 25,
+        "pages_read": 50,
+        "search_result_rows": 1528,
         "group_a_queries": 10,
         "group_a_rows": 756,
         "group_a_unique_repository_ids": 744,
@@ -144,7 +224,10 @@
         "group_b_rows": 450,
         "group_b_unique_repository_ids": 448,
         "global_unique_repository_ids": "unknown_pending_cross_group_merge",
-        "api_errors": 0
+        "api_errors": 0,
+        "group_c_queries": 10,
+        "group_c_rows": 322,
+        "group_c_unique_repository_ids": 317
       },
       "metadata_sample": [
         {
@@ -271,6 +354,7 @@
         "search_history_created": true
       },
       "next_actions": [
+        "continue with unsearched topic families, release pages, GitHub topics, developer repositories and dependency ecosystems",
         "globally merge all repository IDs across query batches",
         "compare candidate IDs and normalized URLs against full history",
         "continue discovery across additional Windows desktop utility categories and topics",
