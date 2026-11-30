@@ -365,7 +365,7 @@
     },
     {
       "date": "2026-11-30",
-      "status": "target_reached_pending_write_verification",
+      "status": "target_reached_written_and_readback_verified",
       "repository": "qwqd025/windows-small-tools-library",
       "branch": "main",
       "search_entry_points": [
@@ -646,12 +646,31 @@
         "repository_id_duplicates": 0,
         "fork_parent_verification": "connector_schema_did_not_expose_fork_parent; follow-up required"
       },
-      "write_status": "pending",
+      "write_status": "verified",
       "next_actions": [
-        "写入并复读 JSON/CSV/README/报告/搜索历史/index.html",
-        "后续补核 Fork parent、Stars、更新时间及 review_needed 第三方许可",
-        "后续每日继续审查 review_needed 并按证据更新状态"
-      ]
+        "后续每日继续补审18个 review_needed 项目的第三方依赖/模型/素材许可",
+        "补充核查仓库 Fork parent 关系（当前连接器未暴露 parent 字段）",
+        "后续补充可靠 Stars 和更新时间数据",
+        "持续执行每日新增至少20个项目的发现任务"
+      ],
+      "write_metrics": {
+        "projects_added": 20,
+        "projects_json_count": 20,
+        "projects_csv_data_rows": 20,
+        "duplicate_repository_ids": 0,
+        "required_fields_missing": 0,
+        "third_party_normal": 2,
+        "third_party_review_needed": 18,
+        "readback_verified": true,
+        "files_written": [
+          "data/projects.json",
+          "data/projects.csv",
+          "README.md",
+          "data/search_history.json",
+          "reports/2026-11-30.md",
+          "index.html"
+        ]
+      }
     }
   ]
 }
