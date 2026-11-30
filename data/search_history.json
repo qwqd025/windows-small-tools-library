@@ -851,7 +851,21 @@
         "projects_csv_changed": false,
         "search_history_updated": true,
         "report_created": true,
-        "readme_updated": true
+        "readme_updated": true,
+        "readback_verified": true,
+        "readback": {
+          "projects_json_parse_ok": true,
+          "projects_json_count": 20,
+          "projects_json_duplicate_repository_ids": 0,
+          "projects_csv_columns": 18,
+          "projects_csv_data_rows": 20,
+          "projects_csv_duplicate_repository_ids": 0,
+          "csv_repository_ids_match_json": true,
+          "missing_required_fields": 0,
+          "invalid_primary_licenses": 0,
+          "invalid_third_party_status_values": 0,
+          "readme_report_search_history_readback": true
+        }
       },
       "blocker": "本轮严格遵守“只允许读取/写入指定档案仓库，严禁读取任何其他仓库”的边界。核验新候选必须读取候选仓库 README、Windows 证据和 LICENSE 原文；在该边界未明确允许对候选仓库进行只读核验前，不能安全开展外部候选检索/读取，因此没有把未经核验的候选写入主表。",
       "next_actions": [
@@ -859,7 +873,7 @@
         "需明确是否允许仅只读访问候选项目公开仓库的 README、Windows 构建证据和 LICENSE 原文；不允许写入候选仓库",
         "获得明确范围后先核验遗留候选，再扩展新领域与查询并持续翻页，直到实际新增20个或出现客观执行限制"
       ],
-      "write_status": "pending_readback"
+      "write_status": "verified"
     }
   ]
 }
