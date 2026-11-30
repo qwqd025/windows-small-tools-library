@@ -23,9 +23,22 @@
 - `data/projects.json`：主数据源。
 - `data/projects.csv`：表格数据。
 - `reports/YYYY-MM-DD.md`：每日执行报告。
-- `dashboard/index.html`：静态搜索和分类页面。
+- `index.html`：GitHub Pages 网站首页。
+- `dashboard/index.html`：兼容旧入口，跳转至网站首页。
 
 每条项目记录应包含名称、仓库地址、repository ID、功能、分类、Windows 支持证据、许可证及原文位置、第三方组件核查状态、语言、Stars、更新时间、复杂度、产品化收费方向、首次发现日期、查重结果和备注。不得编造字段；关键证据不完整的项目不得列为合格项目。
+
+## 网站功能
+
+网站直接读取 `data/projects.json`，提供关键词搜索、分类筛选、排序、统计和项目详情。数据为空时展示空状态，不生成虚构项目。网站为静态前端，不需要服务器、数据库或 API 密钥。
+
+## GitHub Pages 发布
+
+仓库公开地址：`https://github.com/qwqd025/windows-small-tools-library`
+
+预期网站地址：`https://qwqd025.github.io/windows-small-tools-library/`
+
+首次发布请在 GitHub 仓库进入 **Settings → Pages**，在 **Build and deployment** 中选择 **Deploy from a branch**，Branch 选择 `main`，目录选择 `/(root)`，然后保存。等待 Pages 部署完成后，使用上述网站地址访问。后续提交到 main 的网页和数据更新会自动发布。
 
 ## 每日流程
 
@@ -33,9 +46,9 @@
 2. 搜索候选并核验 Windows GUI 支持及许可证原文。
 3. 按 repository ID、URL、改名/迁移和 Fork 关系查重。
 4. 只追加全部条件均满足的新项目。
-5. 同步更新 JSON、CSV、每日报告和检索页面数据。
+5. 同步更新 JSON、CSV、每日报告和网站数据。
 6. 报告搜索数、核验数、合格数、重复数、许可证排除数、其他排除数、新增数、GitHub 写入状态、邮件发送状态。
-7. 推荐最值得开发的 5 个；不足 5 个则按实际数量展示。目标至少 20 个，但不足时绝不降低标准凑数。
+7. 推荐最值得开发的 5 个；不足 5 个则按实际数量展示。目标至少 20 个，但不足时绝不降低标准。
 
 ## 邮件
 
