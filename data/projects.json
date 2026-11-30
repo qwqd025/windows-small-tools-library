@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": null,
+  "last_updated": "2026-11-30",
   "projects": [],
   "deduplication": {
     "primary_key": "github_repository_id",
