@@ -1,15 +1,30 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "last_updated": "2026-11-30",
+  "daily_target": 20,
   "projects": [],
   "deduplication": {
     "primary_key": "github_repository_id",
     "secondary_keys": ["normalized_repository_url", "renamed_or_transferred_repository", "fork_parent_repository_id"]
   },
   "license_policy": {
-    "allowed": ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Zlib"],
-    "excluded": ["GPL", "AGPL", "LGPL", "MPL", "NOASSERTION", "UNKNOWN", "NO_LICENSE"],
-    "require_license_text_review": true,
-    "third_party_components_require_separate_review": true
+    "allowed_primary_licenses": ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Zlib"],
+    "excluded_primary_licenses": ["GPL", "AGPL", "LGPL", "MPL", "NOASSERTION", "UNKNOWN", "NO_LICENSE"],
+    "require_primary_license_text_review": true,
+    "third_party_review": {
+      "normal": "可见主要依赖/素材已检查，未发现明确冲突",
+      "review_needed": "部分依赖/素材许可证未知或尚未完整审计；允许收录，必须记录具体风险，不得宣称整体完全商用安全",
+      "conflict_found": "已发现明确不兼容许可、禁止商业使用条款或授权冲突；排除，不得收录"
+    },
+    "unknown_third_party_license_is_not_automatic_exclusion": true,
+    "explicit_conflict_excludes_project": true,
+    "required_project_fields": ["name", "repository_url", "repository_id", "function", "windows_support_evidence", "primary_license", "primary_license_text_location", "third_party_review_status", "third_party_review_notes"]
+  },
+  "intake_policy": {
+    "daily_minimum_new_projects": 20,
+    "target_counts_actual_verified_core_eligible_database_additions": true,
+    "allow_review_needed_third_party_status": true,
+    "do_not_lower_core_requirements_to_reach_target": true,
+    "continue_searching_until_target_or_documented_execution_blocker": true
   }
 }
