@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "last_updated": "2026-11-30",
   "daily_target": 20,
   "runs": [
@@ -361,6 +361,296 @@
         "read candidate README, LICENSE original text, manifests, lockfiles, assets/model/font license sources and Windows build evidence",
         "audit third-party dependency trees before acceptance",
         "continue until at least 20 fully verified projects are appended or objectively documented execution constraints prevent continuation"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "status": "target_reached_pending_write_verification",
+      "repository": "qwqd025/windows-small-tools-library",
+      "branch": "main",
+      "search_entry_points": [
+        "GitHub Repository Search",
+        "GitHub 网页索引"
+      ],
+      "queries": [
+        "windows desktop utility language:C# stars:>20",
+        "windows WPF utility stars:>10",
+        "windows winforms tool stars:>10",
+        "windows desktop app language:Rust stars:>10",
+        "windows tauri utility desktop stars:>10",
+        "windows desktop app language:Python stars:>20",
+        "windows Qt utility desktop stars:>20",
+        "windows electron desktop utility stars:>20",
+        "windows clipboard tool desktop stars:>10",
+        "windows file utility desktop stars:>10",
+        "Windows screenshot recorder OCR MIT desktop utility",
+        "Windows clipboard manager MIT WinUI desktop",
+        "Windows file organizer Windows desktop MIT",
+        "Windows taskbar utility MIT Windows desktop",
+        "Windows desktop dock app MIT Rust Win32",
+        "Windows right click menu utility MIT WinUI"
+      ],
+      "candidate_projects": [
+        {
+          "repository_id": 783955349,
+          "repository": "peymanr34/clipboard-studio",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已核验主要功能与 MIT 主许可证；WinUI/NuGet 依赖、图标和其他素材尚未逐项核查。"
+        },
+        {
+          "repository_id": 1045134041,
+          "repository": "kobaltgit/Undoit",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "Cargo 依赖树、打包组件和图标素材未完整审计；未知项保留待核查。"
+        },
+        {
+          "repository_id": 1254097309,
+          "repository": "1409114679/Wincy",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已读取 MIT LICENSE；NuGet、SQLite 相关组件及图标素材许可未完整审计。"
+        },
+        {
+          "repository_id": 1381555469,
+          "repository": "ramos1053/Snipster-Windows",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已读取 MIT LICENSE；项目依赖及图标素材清单尚未完整核查。"
+        },
+        {
+          "repository_id": 1387107097,
+          "repository": "Nucs/BetterClipboard",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "仓库提供 THIRD-PARTY-NOTICES；已知 SQLite3 Multiple Ciphers、SQLitePCLRaw、ZstdSharp 等组件，需逐项复核版本及许可兼容性。"
+        },
+        {
+          "repository_id": 1408794238,
+          "repository": "rubenitx/stackshot",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "项目首次录屏时下载 FFmpeg；需确认实际构建配置、FFmpeg 分发方式和编解码组件许可。"
+        },
+        {
+          "repository_id": 1408959004,
+          "repository": "cgranier/glimpse",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "本地 OCR/CLIP 模型、推理运行时及图像处理依赖的许可证和模型来源尚未逐项核查。"
+        },
+        {
+          "repository_id": 1318462348,
+          "repository": "shadesofdeath/Crisp",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "normal",
+          "third_party_review_notes": "README 明确为静态链接单文件且无第三方库；仍应在后续版本更新时复核新增依赖。"
+        },
+        {
+          "repository_id": 1128400628,
+          "repository": "LVXIAOLE/Glyfo",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "Windows OCR 引擎为系统组件；PDF 解析、打包依赖、应用资源和模型组件许可尚未完整审计。"
+        },
+        {
+          "repository_id": 1274164585,
+          "repository": "1tsok/iPrtSc",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已核验 MIT LICENSE 与 Windows 支持；NuGet 依赖和 OCR 相关资源尚未逐项审计。"
+        },
+        {
+          "repository_id": 1022985213,
+          "repository": "louisho5/fastsnip",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "OCR 引擎、语言数据、打包运行时和图标素材许可尚未完整核查。"
+        },
+        {
+          "repository_id": 1308338232,
+          "repository": "HrEnZnAeTkTo/WinCTS",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "Gemini/Google Lens 在线服务及依赖组件、图标素材需进一步审查；在线 API 使用限制应单独记录。"
+        },
+        {
+          "repository_id": 1402189470,
+          "repository": "saintose1/DesktopOrganizer",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已核验 MIT LICENSE；UI/图标资源、NuGet 依赖和安装器打包组件未逐项审计。"
+        },
+        {
+          "repository_id": 1335300084,
+          "repository": "Salmankbdev/file-organizer-pro",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已核验 MIT LICENSE；Flutter 插件、打包组件及随附素材许可未完整审计。"
+        },
+        {
+          "repository_id": 1221301391,
+          "repository": "RedLynx101/Pandora",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已核验 MIT LICENSE；MahApps/UI 依赖、图标和本地媒体资源许可需逐项确认。"
+        },
+        {
+          "repository_id": 1078861885,
+          "repository": "amnweb/thide",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "normal",
+          "third_party_review_notes": "README 声明无依赖并使用静态 CRT；后续仍需随版本变更复核依赖。"
+        },
+        {
+          "repository_id": 1437205350,
+          "repository": "cristiancastineiras/AppStack",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "主体 MIT LICENSE 已核验；Cargo 依赖、图标及发布打包素材尚未逐项审计。"
+        },
+        {
+          "repository_id": 1326213410,
+          "repository": "madscirick/MacBridgeWin",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已核验 MIT LICENSE；NuGet 依赖和图标/视觉资源许可尚未完整审计。"
+        },
+        {
+          "repository_id": 1287272416,
+          "repository": "aungkokomm/RightClickPlus",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "已核验 MIT LICENSE；Windows App SDK、NuGet 依赖和 UI 素材许可尚未完整审计。"
+        },
+        {
+          "repository_id": 1122584172,
+          "repository": "1003129155/jietuba",
+          "status": "core_eligible_added_candidate",
+          "primary_license": "MIT",
+          "license_text_read": true,
+          "windows_evidence_checked": true,
+          "third_party_review_status": "review_needed",
+          "third_party_review_notes": "仓库含 licenses、models、rust_libs 等目录；需逐项检查模型、第三方库和资源授权。"
+        }
+      ],
+      "excluded_candidates": [
+        {
+          "repository": "Frostfleee/fTools",
+          "reason": "LICENSE 明确列出 LGPL-3.0 LAME/libheif 依赖，当前政策 conflict_found 排除"
+        },
+        {
+          "repository": "Darboux-hub/ScreenSnipper",
+          "reason": "PyQt5 GPL/商业授权条件未解决，排除"
+        },
+        {
+          "repository": "naderi/trayme",
+          "reason": "LICENSE 明确禁止销售及收费捆绑，主体许可不在允许列表"
+        },
+        {
+          "repository": "thecmdguy/Ducky",
+          "reason": "PySide6/LGPL-3.0 依赖存在明确许可冲突待解决"
+        },
+        {
+          "repository": "anilkay/WindowsUtils",
+          "reason": "未能读取 LICENSE 原文"
+        },
+        {
+          "repository": "Clebson-Torres/c_launcher",
+          "reason": "未能读取 LICENSE 原文"
+        },
+        {
+          "repository": "AM0SK/SimpleWindowsTools",
+          "reason": "未能读取 LICENSE 原文"
+        },
+        {
+          "repository": "limbo666/DesktopFramesPlus",
+          "reason": "未能读取 LICENSE 原文"
+        },
+        {
+          "repository": "LCMasterSpark/SmallToolsByLCM",
+          "reason": "本轮定位优先聚焦独立小工具，复杂综合工具箱暂不收录"
+        }
+      ],
+      "metrics": {
+        "github_repository_search_queries": 10,
+        "web_discovery_themes": 6,
+        "core_eligible_candidates": 20,
+        "license_texts_read": 20,
+        "windows_evidence_passed": 20,
+        "third_party_normal": 2,
+        "third_party_review_needed": 18,
+        "explicit_conflict_excluded": 4,
+        "missing_or_unacceptable_primary_license_excluded": 4,
+        "projects_added": 20,
+        "target": 20,
+        "target_gap": 0,
+        "repository_id_duplicates": 0,
+        "fork_parent_verification": "connector_schema_did_not_expose_fork_parent; follow-up required"
+      },
+      "write_status": "pending",
+      "next_actions": [
+        "写入并复读 JSON/CSV/README/报告/搜索历史/index.html",
+        "后续补核 Fork parent、Stars、更新时间及 review_needed 第三方许可",
+        "后续每日继续审查 review_needed 并按证据更新状态"
       ]
     }
   ]
