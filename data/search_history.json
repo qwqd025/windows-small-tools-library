@@ -896,7 +896,14 @@
         "Windows XP 浏览器桌面模拟 WinXp（README 核验）",
         "Tauri WebView2 Windows 桌面封装工具 webview-shell（README 核验）",
         "Windows 网站桌面封装 ZWebWrap（README 核验）",
-        "本地多功能 Windows 工具箱 ToolKnit（README 核验）"
+        "本地多功能 Windows 工具箱 ToolKnit（README 核验）",
+        "简体中文 Windows 桌面整理工具 LucidDesk（README/Licence 核验）",
+        "简体中文 Windows 剪贴板工具 YouBoard（README/Licence 核验）",
+        "Windows 多窗格文件管理器 4Dir（README/Licence 核验）",
+        "Windows 托盘文本片段工具 CopyNote（README/Licence 核验）",
+        "Windows 拖放暂存工具 Traydex（README/Licence 核验）",
+        "Windows Meshtastic 客户端 Meshhessen（README/Licence 核验）",
+        "HTML CSS JavaScript Windows 11 UI 模拟 w11CSS（README/Licence 核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -934,7 +941,14 @@
         501321408,
         1404636812,
         1429482184,
-        1322259865
+        1322259865,
+        1395853447,
+        1306929964,
+        1427267268,
+        1211187734,
+        1423852275,
+        1152714648,
+        432506785
       ],
       "candidate_projects": [
         {
@@ -1146,28 +1160,97 @@
           "project_type": "Windows 网站桌面封装工具",
           "windows_evidence_checked": true,
           "license": "GPL-3.0-or-later"
+        },
+        {
+          "repository_id": 1395853447,
+          "repository": "Yuch3nE/luciddesk",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 桌面整理工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1306929964,
+          "repository": "cloudxys/YouBoard",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 剪贴板管理工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1427267268,
+          "repository": "gkstmdahr/4Dir",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 多窗格文件管理器",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 1211187734,
+          "repository": "DiHard/CopyNote",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 托盘文本片段工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1423852275,
+          "repository": "ipavlin98/traydex",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 拖放暂存工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1152714648,
+          "repository": "SMLunchen/mh_windowsclient",
+          "status": "added",
+          "original_language": "德文（附英文摘要）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows Meshtastic 设备客户端",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 432506785,
+          "repository": "Laaouatni/w11CSS",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "HTML/Web Windows 11 界面模拟",
+          "windows_evidence_checked": true,
+          "license": "MIT"
         }
       ],
       "metrics": {
-        "queries": 12,
-        "search_pages": 12,
-        "repository_metadata_checks": 35,
-        "readmes_examined": 22,
-        "projects_added": 21,
-        "original_simplified_chinese_added": 6,
-        "html_projects_added": 10,
-        "other_projects_added": 6,
+        "queries": 19,
+        "search_pages": 18,
+        "repository_metadata_checks": 42,
+        "readmes_examined": 29,
+        "projects_added": 28,
+        "original_simplified_chinese_added": 8,
+        "html_projects_added": 11,
+        "other_projects_added": 9,
         "target": 100,
-        "target_gap": 79,
+        "target_gap": 72,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 8
+        "latest_increment": 7
       },
       "next_actions": [
-        "DeskBox 的默认 README 为英文，简体中文文件属于译本，已按原始语言规则调整为普通优先级；后续按默认文档语言核验中文优先标签",
-        "继续从中文 Windows 软件、HTML/CSS/JavaScript 桌面项目、Windows 原生工具、Python/Rust/Go/Qt 等方向搜索",
-        "继续追加，直到当日累计实际新增达到 100 或遇到客观运行限制",
-        "补充 Stars、更新时间、Fork 上游和第三方依赖信息；未知字段保留待补充，不作为收录门槛"
+        "继续从中文 Windows 桌面工具、HTML/CSS/JavaScript 界面、文件管理、剪贴板、系统效率工具等方向扩展",
+        "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
+        "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
     }
   ]
