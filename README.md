@@ -194,3 +194,18 @@
 | [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | Windows 快速启动器与文件搜索工具：通过快捷键呼出搜索框，搜索文件、应用、设置和网页，支持 Everything 索引及社区插件扩展，提供安装版和便携版。 | 英文 | MIT |
 
 注：Convenient Window 使用 PolyForm Noncommercial 1.0.0 非商业许可；Flow Launcher 当前默认分支为 dev；其他第三方依赖和系统 API 行为仍需补充核查。
+
+
+## 2026-12-01 第七轮继续补充入库
+
+本轮实际新增 **5** 个项目；当日累计新增 **59 / 100**，仍差 **41** 个。本轮新增 Windows 图片查看、屏幕录制、视频悬停预览和音频路由/设备切换工具。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [Quick Picture Viewer](https://github.com/ModuleArt/quick-picture-viewer) | Windows 轻量图片查看器：用于快速浏览本地图片，作为 Windows 默认照片查看器的替代方案；提供独立桌面程序和 GitHub Releases 下载。 | 英文 | GPL-3.0 |
+| [Quick Screen Recorder](https://github.com/ModuleArt/quick-screen-recorder) | Windows 轻量屏幕录制工具：使用 C# WinForms 构建，提供 Windows 7、8.1 和 10 安装包，适合快速录制桌面屏幕。 | 英文 | GPL-3.0 |
+| [ExplorerVideoPreview](https://github.com/AleksaB98/ExplorerVideoPreview) | Windows 11 资源管理器视频悬停预览工具：鼠标悬停视频文件时在旁边播放可浏览整段视频的预览，支持设置预览大小、清晰度、帧步进速度、网络驱动器和缓存清理。 | 英文 | MIT |
+| [Eario](https://github.com/ThomasDev-1/Eario) | Windows 应用音频路由托盘工具：将正在运行的应用拖放到不同音频输出设备卡片，记住每个应用的输出路由，支持设备主音量、默认设备切换和托盘隐藏项管理。 | 英文 | MIT |
+| [AutoAudioSwitch](https://github.com/kimchiJJaguri/AutoAudioSwitch) | Windows 托盘音频输出切换工具：点击托盘图标即可轮换下一个输出设备，右键选择指定设备，并支持全局快捷键和自定义快捷键。 | 英文 | MIT（README 徽章声明；根目录未找到 LICENSE 文件） |
+
+注：AutoAudioSwitch README 有 MIT 徽章，但根目录未找到 LICENSE 原文；Eario 使用未公开的 Windows 内部音频策略接口；第三方组件许可待补充。
