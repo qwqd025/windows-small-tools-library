@@ -890,7 +890,13 @@
         "windows desktop app language:TypeScript（第1页）",
         "windows portable software tools（第1页）",
         "windows desktop utility language:Python（第1页）",
-        "windows tool language:Go（第1页）"
+        "windows tool language:Go（第1页）",
+        "Windows 桌面整理工具简体中文 DeskBox、WinShun、WinUtil CN（README 核验）",
+        "Windows 11 HTML/CSS/JavaScript 桌面小组件 WinWidgets（README 核验）",
+        "Windows XP 浏览器桌面模拟 WinXp（README 核验）",
+        "Tauri WebView2 Windows 桌面封装工具 webview-shell（README 核验）",
+        "Windows 网站桌面封装 ZWebWrap（README 核验）",
+        "本地多功能 Windows 工具箱 ToolKnit（README 核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -920,7 +926,15 @@
         1147467565,
         316651031,
         296670815,
-        420105659
+        420105659,
+        1266135511,
+        1409660690,
+        1269796135,
+        1319152789,
+        501321408,
+        1404636812,
+        1429482184,
+        1322259865
       ],
       "candidate_projects": [
         {
@@ -1052,27 +1066,107 @@
           "project_type": "Windows 软件资源目录",
           "windows_evidence_checked": true,
           "license": "未知（待补充）"
+        },
+        {
+          "repository_id": 1266135511,
+          "repository": "Tianyu199509/DeskBox",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 桌面整理应用",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0-only（另提供商业授权）"
+        },
+        {
+          "repository_id": 1409660690,
+          "repository": "LingCore/WinShun",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 文件搜索与启动器",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1269796135,
+          "repository": "yasewang1337-svg/winutil-cn",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 系统维护工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1319152789,
+          "repository": "YaoArmy/toolknit-desktop",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 本地多功能工具箱",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 501321408,
+          "repository": "beyluta/WinWidgets",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows HTML 桌面小组件应用",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 1404636812,
+          "repository": "wieslawsoltes/WinXp",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "HTML/Web Windows 桌面模拟项目",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 1429482184,
+          "repository": "arijumadi/webview-shell",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows WebView 桌面封装工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1322259865,
+          "repository": "TheHolyOneZ/ZWebWrap",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 网站桌面封装工具",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0-or-later"
         }
       ],
       "metrics": {
-        "queries": 6,
-        "search_pages": 6,
-        "repository_metadata_checks": 27,
-        "readmes_examined": 14,
-        "projects_added": 13,
-        "original_simplified_chinese_added": 3,
-        "html_projects_added": 5,
+        "queries": 12,
+        "search_pages": 12,
+        "repository_metadata_checks": 35,
+        "readmes_examined": 22,
+        "projects_added": 21,
+        "original_simplified_chinese_added": 7,
+        "html_projects_added": 9,
         "other_projects_added": 5,
         "target": 100,
-        "target_gap": 87,
+        "target_gap": 79,
         "duplicates_skipped": 0,
-        "unverified_candidates_not_added": 0
+        "unverified_candidates_not_added": 0,
+        "latest_increment": 8
       },
       "next_actions": [
-        "继续从 HTML/JavaScript、C#/.NET、Python、Rust、Go、Qt 等方向搜索并翻页",
-        "补充项目 Stars、更新时间、许可证和 Fork 上游资料（均不作为收录门槛）",
-        "优先核验原始简体中文项目，其次 HTML/网页技术项目",
-        "继续追加，直到当日累计实际新增达到 100 或遇到客观运行限制"
+        "继续从中文 Windows 软件、HTML/CSS/JavaScript 桌面项目、Windows 原生工具、Python/Rust/Go/Qt 等方向搜索",
+        "继续追加，直到当日累计实际新增达到 100 或遇到客观运行限制",
+        "补充 Stars、更新时间、Fork 上游和第三方依赖信息；未知字段保留待补充，不作为收录门槛"
       ]
     }
   ]
