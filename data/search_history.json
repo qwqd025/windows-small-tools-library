@@ -910,7 +910,11 @@
         "Windows 11 原生 TinyVolumeMixer（README/LICENSE核验）",
         "Windows 系统托盘文件快捷入口 TrayDir（README核验）",
         "Windows/macOS 可视化剪贴板工具 vPaste（README/LICENSE核验）",
-        "Windows 剪贴板历史管理器 Electron 项目（README/LICENSE核验）"
+        "Windows 剪贴板历史管理器 Electron 项目（README/LICENSE核验）",
+        "Windows 屏幕批注白板 Inkeys（README/LICENSE核验）",
+        "简体中文 Windows HTML 网页单文件封装 lw.Web2App（README/LICENSE核验）",
+        "Windows 10/11 Rust Background Muter（README/LICENSE核验）",
+        "Flutter screen_text_extractor Windows 平台支持（README/LICENSE核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -1317,22 +1321,22 @@
         }
       ],
       "metrics": {
-        "queries": 26,
-        "search_pages": 24,
-        "repository_metadata_checks": 50,
-        "readmes_examined": 36,
-        "projects_added": 35,
-        "original_simplified_chinese_added": 9,
-        "html_projects_added": 11,
-        "other_projects_added": 15,
+        "queries": 67,
+        "search_pages": 47,
+        "repository_metadata_checks": 72,
+        "readmes_examined": 58,
+        "projects_added": 39,
+        "original_simplified_chinese_added": 10,
+        "html_projects_added": 12,
+        "other_projects_added": 17,
         "target": 100,
-        "target_gap": 65,
+        "target_gap": 61,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 7
+        "latest_increment": 4
       },
       "next_actions": [
-        "继续从中文 Windows 小工具、文件预览、剪贴板、系统托盘、音频与硬件配套工具等方向扩展",
+        "继续从中文 Windows 软件、HTML/Web 桌面封装、屏幕批注、文件处理、音视频和系统效率工具方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
