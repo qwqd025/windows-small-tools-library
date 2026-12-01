@@ -1,6 +1,6 @@
 # Windows 实用小工具档案库
 
-持续发现、核验并归档适合普通用户使用、可作为独立 Windows 桌面小工具产品化的开源项目。
+持续发现、核验并归档 Windows 桌面应用、工具、脚本、自动化、开发组件、插件、HTML/Web 应用及跨平台 Windows 软件；是否适合商业化仅作参考，不作为收录门槛。
 
 ## 每日目标与收录范围（2026-12-01 起生效）
 
@@ -75,7 +75,7 @@
 
 ## 邮件
 
-收件人：`sangkl@163.com`。GitHub 写入成功并复读核验后发送。达到目标时列出当天全部新增和最多 5 个推荐；未达目标时主题必须标注“未达目标/待续”，报告实际新增与差额。写入失败不发送项目清单。
+收件人：`sangkl@163.com`。GitHub 写入成功并复读核验后发送。达到目标时列出当天全部新增和最多 10 个推荐；未达目标时主题必须标注“未达目标/待续”，报告实际新增与差额。写入失败不发送项目清单。
 
 ## 安全边界
 
@@ -346,3 +346,34 @@
 ## 最终排序复核
 
 当日新增 101 个项目的排序复核结果：原始简体中文项目 **20** 个，HTML/Web 技术优先项目 **17** 个，其他 Windows 相关项目 **64** 个。已将 Electron、Tauri 和 Svelte/WebView 前端项目纳入 HTML/Web 优先级；原生 Windows 应用即使支持预览 HTML 文件，也不因此自动归入 Web 项目。
+
+
+## 2026-12-02 本轮执行结果
+
+本轮实际新增 **100 / 100** 个项目，目标差额 **0**。主表由 121 条增加至 **221 条**。本轮新增项目中，原始简体中文项目 **8** 个；HTML/Web 优先级项目（不含已计入原始简体中文组的项目）**22** 个；其他语言项目 **70** 个。Repository ID 重复 **0** 个；新增项目均核验公开仓库元数据、README/说明及 Windows 关联证据，GitHub 元数据均显示非 Fork 且无 parent。
+
+本轮重点补充文件管理、文件搜索、截图/OCR、PDF、格式转换、音频设备、剪贴板、系统监控、桌面增强、PowerShell 自动化、HTML/Web 开发框架、密码管理、软件包管理、远程桌面和终端工具。原始简体中文项目已置于本轮新增顺序前部，HTML/Web 项目紧随其后。许可证及第三方依赖只记录为资料；未读取许可证原文的位置保持空值，未知许可证和待核查依赖不构成排除理由。
+
+### 本轮优先关注（最多 10 项）
+
+1. [Filee](https://github.com/KnifeLemon/Filee) — Windows 10/11 离线多格式转换器，支持大量常见文档和媒体格式。
+2. [RustDesk](https://github.com/rustdesk/rustdesk) — 自建远程桌面方案，跨平台覆盖面广。
+3. [Alacritty](https://github.com/alacritty/alacritty) — 高性能跨平台终端模拟器。
+4. [Yazi](https://github.com/sxyazi/yazi) — Rust 终端文件管理器，异步文件操作设计值得参考。
+5. [System Informer](https://github.com/winsiderss/systeminformer) — Windows 系统资源监控与调试工具。
+6. [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) — Windows 托盘显示器亮度管理工具。
+7. [MantisZip](https://github.com/mantis3d/MantisZip) — 原始简体中文 Windows 压缩解压工具，支持压缩包内预览。
+8. [Hamster Archiver](https://github.com/CarlosZ16420/hamster-archiver) — 原始简体中文本地资源归档与批量校验工具。
+9. [离线 PDF 工具集](https://github.com/wallechfox/offline-pdf-tools) — 原始简体中文单文件 HTML 离线 PDF 工具。
+10. [快贴 KwikPaste](https://github.com/ManSanDADADA/KwikPaste) — 原始简体中文 Windows/macOS 本地优先剪贴板管理器。
+
+### 新增项目分类
+
+- 文件管理与搜索：多标签/双栏文件管理、元数据搜索、NTFS 索引、终端文件管理。
+- OCR 与 PDF：Windows OCR、离线识别、PDF 工作台、浏览器本地 PDF 处理。
+- 格式与媒体：批量文件转换、视频/音频处理、图像资源密度转换。
+- 系统与效率：音频设备切换、剪贴板历史、系统监控、桌面与任务栏增强。
+- 自动化与开发：PowerShell 脚本、Windows 配置、HTML/CSS/JavaScript 桌面框架和浏览器应用。
+- 安全与连接：密码管理、软件包管理、远程桌面和终端工具。
+
+写入核验完成后，JSON、CSV、README、搜索历史、日报和网页展示文件均应保持一致；网站筛选支持原始语言、技术栈、分类和项目类型。
