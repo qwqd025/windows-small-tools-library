@@ -111,3 +111,20 @@
 | [ZWebWrap](https://github.com/TheHolyOneZ/ZWebWrap) | 将网站封装成独立桌面窗口，提供站点隔离、每应用会话、代理、快捷键、自定义 CSS/JavaScript 和过滤规则；支持 Windows 与 Linux。 | 英文 | GPL-3.0-or-later |
 
 注：许可证未知、依赖或素材尚未完整核查的项目均明确标记待补充，不作为收录门槛；WinXP 根目录未找到 LICENSE，ToolKnit 仓库上游/镜像关系待核实，ZWebWrap 暂无正式 Release。
+
+
+## 2026-12-01 再次继续补充入库
+
+本轮实际新增 **7** 个项目；当日累计新增 **28 / 100**，仍差 **72** 个。本轮新增包含 2 个原始简体中文项目（LucidDesk、YouBoard），1 个 HTML/Web 界面模拟项目（w11CSS）。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [LucidDesk](https://github.com/Yuch3nE/luciddesk) | Windows 桌面整理工具：通过桌面面板、标签页和自动分类规则整理图标与文件夹，支持 Everything 搜索、空格预览、布局备份恢复，并可与 AI Agent 联动。 | 简体中文 | MIT |
+| [YouBoard](https://github.com/cloudxys/YouBoard) | Windows/macOS 剪贴板历史管理器：自动记录文本、图片、文件和网址，加密保存在本机；支持搜索、标签、收藏、桌面小组件、AI 就地处理和手机传输。 | 简体中文 | MIT |
+| [4Dir](https://github.com/gkstmdahr/4Dir) | Windows 多窗格标签式文件管理器：最多20个窗格、每窗格独立标签页，支持文件名即时搜索、拖放、Windows 右键菜单及 Git/SVN 状态显示；提供便携版。 | 英文 | GPL-3.0 |
+| [CopyNote](https://github.com/DiHard/CopyNote) | Windows/macOS 托盘文本片段管理器：保存常用邮件、地址、编号和模板，支持快速搜索复制、系统主题、登录启动及自动更新。 | 英文 | MIT |
+| [Traydex](https://github.com/ipavlin98/traydex) | Windows 拖放暂存架：拖动文件时自动弹出面板，可临时收纳文件、文件夹、图片、文本和链接，再批量拖到目标文件夹或应用；支持便携版。 | 英文 | MIT |
+| [Meshhessen Client](https://github.com/SMLunchen/mh_windowsclient) | Meshtastic 设备 Windows 客户端：支持消息收发、节点管理、无线链路分析、离线栅格/矢量地图、3D 地形、遥测面板和设备远程配置。 | 德文（附英文摘要） | GPL-3.0 |
+| [Windows 11 CSS（w11CSS）](https://github.com/Laaouatni/w11CSS) | 基于原生 HTML、CSS 和 JavaScript 的 Windows 11 浏览器界面模拟项目，重现开始菜单、任务栏、小组件、窗口和桌面交互，可直接通过浏览器体验。 | 英文 | MIT |
+
+注：w11CSS 是浏览器中的 Windows 11 界面模拟，不是原生 Windows 安装应用；Meshhessen Client 面向 Meshtastic 设备；第三方依赖和素材授权尚未逐项核查的情况已标记待补充。
