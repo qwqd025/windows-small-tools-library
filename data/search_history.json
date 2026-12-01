@@ -914,7 +914,16 @@
         "Windows 屏幕批注白板 Inkeys（README/LICENSE核验）",
         "简体中文 Windows HTML 网页单文件封装 lw.Web2App（README/LICENSE核验）",
         "Windows 10/11 Rust Background Muter（README/LICENSE核验）",
-        "Flutter screen_text_extractor Windows 平台支持（README/LICENSE核验）"
+        "Flutter screen_text_extractor Windows 平台支持（README/LICENSE核验）",
+        "Windows 中文 USBLink USB/IP EasyTier 设备共享（README核验）",
+        "Windows AI Search Assistant Electron 划词助手（README核验）",
+        "日语字幕转录翻译 zxdeID/j2c-subtitler（README核验）",
+        "Windows 11 网易云歌单导出 NeteasePlaylistExporter（README核验）",
+        "Windows 选读 Xuandu TTS（README核验）",
+        "Windows 11 Translation Flow 视频字幕超分（README核验）",
+        "Windows 划词助手 Huaci Assistant（README核验）",
+        "Windows 中文桌面工具 Hunlongyu/mt（README核验）",
+        "Windows You2Bi 中文配音投稿队列（README核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -966,7 +975,16 @@
         1451239673,
         246950856,
         1286830182,
-        1285166580
+        1285166580,
+        1364005243,
+        1264174157,
+        1246732913,
+        1446897046,
+        1303011995,
+        1426383324,
+        1313009952,
+        1438263080,
+        1463841330
       ],
       "candidate_projects": [
         {
@@ -1318,25 +1336,115 @@
           "project_type": "Windows 剪贴板历史管理器",
           "windows_evidence_checked": true,
           "license": "MIT"
+        },
+        {
+          "repository_id": 1364005243,
+          "repository": "cinitdev/USBLink",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows USB/IP 设备共享工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 1264174157,
+          "repository": "Lyrics-nju/ai-selection-assistant",
+          "status": "added",
+          "original_language": "英文/简体中文双语",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 划词 AI 搜索工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1246732913,
+          "repository": "zxdeID/j2c-subtitler",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 日语字幕转录翻译工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1446897046,
+          "repository": "beiluoshimenxing/NeteasePlaylistExporter",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 网易云歌单数据导出工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1303011995,
+          "repository": "mpbfx/xuandu",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 划词语音朗读工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 1426383324,
+          "repository": "escaper74/translation-flow-open",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 视频字幕翻译与增强工具",
+          "windows_evidence_checked": true,
+          "license": "Apache-2.0"
+        },
+        {
+          "repository_id": 1313009952,
+          "repository": "ybhuang995-dev/huaci-assistant",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 划词 AI 助手",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1438263080,
+          "repository": "Hunlongyu/mt",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 单文件桌面效率工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1463841330,
+          "repository": "lhl1/You2Bi",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 视频中文配音与投稿工具",
+          "windows_evidence_checked": true,
+          "license": "Apache-2.0"
         }
       ],
       "metrics": {
-        "queries": 67,
-        "search_pages": 47,
-        "repository_metadata_checks": 72,
-        "readmes_examined": 58,
-        "projects_added": 39,
-        "original_simplified_chinese_added": 10,
+        "queries": 85,
+        "search_pages": 55,
+        "repository_metadata_checks": 82,
+        "readmes_examined": 68,
+        "projects_added": 48,
+        "original_simplified_chinese_added": 18,
         "html_projects_added": 12,
-        "other_projects_added": 17,
+        "other_projects_added": 18,
         "target": 100,
-        "target_gap": 61,
+        "target_gap": 52,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 4
+        "latest_increment": 9
       },
       "next_actions": [
-        "继续从中文 Windows 软件、HTML/Web 桌面封装、屏幕批注、文件处理、音视频和系统效率工具方向扩展",
+        "继续从中文 Windows 桌面效率工具、视频/字幕/音频工具、系统组件、HTML/Web 封装和开发工具方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
