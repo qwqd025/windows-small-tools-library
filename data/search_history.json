@@ -903,7 +903,14 @@
         "Windows 托盘文本片段工具 CopyNote（README/Licence 核验）",
         "Windows 拖放暂存工具 Traydex（README/Licence 核验）",
         "Windows Meshtastic 客户端 Meshhessen（README/Licence 核验）",
-        "HTML CSS JavaScript Windows 11 UI 模拟 w11CSS（README/Licence 核验）"
+        "HTML CSS JavaScript Windows 11 UI 模拟 w11CSS（README/Licence 核验）",
+        "简体中文 Windows 桌宠短语工具 PetPhrase（README/LICENSE核验）",
+        "Windows 11 文件悬停预览 Rust Hover Preview（README/LICENSE核验）",
+        "AJAZZ 无线鼠标电池托盘工具（README/LICENSE核验）",
+        "Windows 11 原生 TinyVolumeMixer（README/LICENSE核验）",
+        "Windows 系统托盘文件快捷入口 TrayDir（README核验）",
+        "Windows/macOS 可视化剪贴板工具 vPaste（README/LICENSE核验）",
+        "Windows 剪贴板历史管理器 Electron 项目（README/LICENSE核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -948,7 +955,14 @@
         1211187734,
         1423852275,
         1152714648,
-        432506785
+        432506785,
+        1289381865,
+        1140310026,
+        1447230512,
+        1451239673,
+        246950856,
+        1286830182,
+        1285166580
       ],
       "candidate_projects": [
         {
@@ -1230,25 +1244,95 @@
           "project_type": "HTML/Web Windows 11 界面模拟",
           "windows_evidence_checked": true,
           "license": "MIT"
+        },
+        {
+          "repository_id": 1289381865,
+          "repository": "chengbuilds/PetPhrase",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 桌宠与短语管理工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1140310026,
+          "repository": "cosmokud/rust-hover-preview",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 文件悬停预览工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1447230512,
+          "repository": "iSentinel/AJAZZ-Battery-Tray",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 无线鼠标电池监控工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1451239673,
+          "repository": "Marrkin/tiny-volume-mixer",
+          "status": "added",
+          "original_language": "葡萄牙语",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 应用音量混合器",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 246950856,
+          "repository": "SamuelSVD/TrayDir",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 系统托盘快捷入口",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 1286830182,
+          "repository": "Loxonl/vPaste-desktop",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 可视化剪贴板管理器",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0-only"
+        },
+        {
+          "repository_id": 1285166580,
+          "repository": "GrizziiBear/clipboard-history-manager",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 剪贴板历史管理器",
+          "windows_evidence_checked": true,
+          "license": "MIT"
         }
       ],
       "metrics": {
-        "queries": 19,
-        "search_pages": 18,
-        "repository_metadata_checks": 42,
-        "readmes_examined": 29,
-        "projects_added": 28,
-        "original_simplified_chinese_added": 8,
+        "queries": 26,
+        "search_pages": 24,
+        "repository_metadata_checks": 50,
+        "readmes_examined": 36,
+        "projects_added": 35,
+        "original_simplified_chinese_added": 9,
         "html_projects_added": 11,
-        "other_projects_added": 9,
+        "other_projects_added": 15,
         "target": 100,
-        "target_gap": 72,
+        "target_gap": 65,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
         "latest_increment": 7
       },
       "next_actions": [
-        "继续从中文 Windows 桌面工具、HTML/CSS/JavaScript 界面、文件管理、剪贴板、系统效率工具等方向扩展",
+        "继续从中文 Windows 小工具、文件预览、剪贴板、系统托盘、音频与硬件配套工具等方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
