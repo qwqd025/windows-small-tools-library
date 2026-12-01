@@ -267,3 +267,19 @@
 | [Snipping OCR](https://github.com/sangyuxiaowu/Snipping_OCR) | Windows 离线截图 OCR 工具：调用系统截图功能捕获图像，使用 SimdPaddleOCR 与 PP-OCRv6 tiny 模型识别中英文，支持剪贴板图片和离线识别。 | 英文（另有简体中文译本） | 未知（未找到根目录 LICENSE 文件） |
 
 注：Snipping OCR 根目录未找到 LICENSE；Snow Shot README 许可徽章标注 GPL-3.0-or-later；cclank/quickshot 与 venkey123456789/QuickShot 是两个不同仓库。
+
+
+## 2026-12-01 第十二轮继续补充入库
+
+本轮实际新增 **6** 个项目；当日累计新增 **83 / 100**，仍差 **17** 个。本轮新增 AMD Radeon 驱动精简、Lenovo 键盘背光控制、USB 安全弹出、磁盘缓存预热、应用音量快捷键和 Windows 系统维护工具。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [Radeon Software Slimmer](https://github.com/GSDragoon/RadeonSoftwareSlimmer) | AMD Radeon 显卡驱动精简工具：选择 Radeon Software 安装包中的可选组件，移除不需要的功能和附加软件，减少驱动安装内容并控制后台组件。 | 英文 | GPL-3.0 |
+| [Keyboard Backlight for Lenovo](https://github.com/SaltwaterC/KeyboardBacklightForLenovo) | 联想笔记本键盘背光控制工具：提供 Windows 系统托盘应用、命令行工具和后台服务，可设置关闭/低亮/高亮状态，并按启动、屏幕点亮等事件自动恢复背光状态。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [Hot Eject](https://github.com/yemikudaisi/hot-eject) | Windows USB 安全弹出快捷键工具：允许为安全弹出 USB 驱动器分配全局热键，并通过托盘/选项窗口显示可移除设备状态和弹出通知。 | 英文 | MIT（README 声明；根目录未找到 LICENSE 文件） |
+| [HDD Cache Warmer](https://github.com/smile-plzz/HDDCacheWarmer-windows-software) | Windows 磁盘文件缓存预热工具：递归读取指定文件夹或磁盘中的文件，将常用文件数据预读到操作系统文件缓存；支持暂停/继续/取消、进度显示和资源管理器右键菜单。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [App Volume Keys](https://github.com/DopaLab/App-Volume-Keys) | Windows 应用音量快捷键工具：在系统托盘运行，可自定义键盘按钮控制电脑主音量或前台应用音量，支持开机启动和单文件 EXE 运行。 | 英文 | MIT |
+| [Windows Senior](https://github.com/denfry/WindowsCleaner) | Windows 10/11 系统维护工具：提供磁盘清理、隐私与性能调整、健康检查和修复，包含约110项清理任务，并以 PowerShell 构建桌面界面和安装程序。 | 英文 | MIT |
+
+注：Keyboard Backlight for Lenovo 与 HDD Cache Warmer 根目录未找到 LICENSE；HDD Cache Warmer README 说明尚未在 Windows 环境编译或运行；Hot Eject README 声明 MIT，但未找到根目录 LICENSE 原文。
