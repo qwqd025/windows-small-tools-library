@@ -93,3 +93,21 @@
 ## 2026-12-01 新版规则执行结果
 
 本轮按每日新增 100 个的新规则执行，实际新增 **13 个**，其中原始简体中文 **3 个**、HTML/Web 技术相关 **5 个**，距离目标还差 **87 个**。项目已按原始简体中文优先顺序写入主表；其余项目功能介绍均已整理为简体中文。搜索和核验受到本轮 GitHub 连接器调用及执行时长限制，未将未核验候选计入新增，待续查询与候选 ID 已保存至 `data/search_history.json`。
+
+
+## 2026-12-01 继续补充入库
+
+本轮继续新增 **8** 个项目；当日累计 **21 / 100**，仍差 **79** 个。新增项目已写入 JSON/CSV 主表，原始简体中文项目优先，其次为 HTML/Web 相关项目。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [DeskBox](https://github.com/Tianyu199509/DeskBox) | Windows 10/11 桌面整理工具：通过真实文件夹格子管理桌面文件，并提供剪贴板历史、全局搜索、待办随记、天气音乐组件和自定义桌面小组件。 | 简体中文 | GPL-3.0-only（另提供商业授权） |
+| [Win顺（WinShun）](https://github.com/LingCore/WinShun) | Windows 文件搜索与快速启动器：双击 Ctrl 呼出搜索框，可搜索文件、文件内容、应用、系统设置和剪贴板历史，并支持拼音搜索与快捷操作。 | 简体中文 | MIT |
+| [WinUtil CN](https://github.com/yasewang1337-svg/winutil-cn) | Windows 软件管理与系统维护工具，提供软件安装/升级/卸载清单、系统优化与恢复历史、Windows 更新配置以及 Windows 10/11 安装镜像制作。 | 简体中文 | MIT |
+| [ToolKnit](https://github.com/YaoArmy/toolknit-desktop) | Windows 本地多功能桌面工具箱，整合音视频处理、图片转换压缩、PDF/文档处理、AI 对话和文本工具，主打本地处理与文件不上传。 | 简体中文 | MIT |
+| [WinWidgets](https://github.com/beyluta/WinWidgets) | Windows 11 桌面小组件应用，允许使用 HTML、CSS 和 JavaScript 创建桌面 Widget，并可通过脚本响应原生系统事件。 | 英文 | GPL-3.0 |
+| [WinXP（XP Desktop）](https://github.com/wieslawsoltes/WinXp) | 使用原生 HTML、CSS 和 JavaScript 在浏览器中重现 Windows XP 桌面，内含 56 个应用定义、虚拟文件系统、窗口管理器、媒体与辅助工具。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [webview-shell](https://github.com/arijumadi/webview-shell) | 将任意网址封装为轻量桌面应用，基于 Tauri 2 调用 Windows WebView2，不捆绑 Electron 或 Chromium，并可生成带独立名称、图标和应用标识的安装包。 | 英文 | MIT |
+| [ZWebWrap](https://github.com/TheHolyOneZ/ZWebWrap) | 将网站封装成独立桌面窗口，提供站点隔离、每应用会话、代理、快捷键、自定义 CSS/JavaScript 和过滤规则；支持 Windows 与 Linux。 | 英文 | GPL-3.0-or-later |
+
+注：许可证未知、依赖或素材尚未完整核查的项目均明确标记待补充，不作为收录门槛；WinXP 根目录未找到 LICENSE，ToolKnit 仓库上游/镜像关系待核实，ZWebWrap 暂无正式 Release。
