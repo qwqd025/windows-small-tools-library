@@ -297,3 +297,18 @@
 | [PowerShell MiniApps](https://github.com/HerbsRy-Cyber/PowerShellMiniApps) | PowerShell WinForms 小应用模板：通过单个 PowerShell 脚本生成专业桌面 GUI，提供复选框、按钮和操作选择界面，可用于快速构建 Windows 清理和维护类小工具。 | 英文 | MIT |
 
 注：Windows Virtual Desktop Helper 根目录未找到 LICENSE；iPrint Utility 使用 EUPL-1.2；PowerShell MiniApps 是 GUI 开发模板而非单一终端用户工具。
+
+
+## 2026-12-01 第十四轮继续补充入库
+
+本轮实际新增 **5** 个项目；当日累计新增 **92 / 100**，仍差 **8** 个。本轮新增 EShot、SnapTray、Shotera、DesktopTools 和 Tools3000，覆盖截图、标注、录屏、OCR 和综合桌面效率功能。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [EShot](https://github.com/Benoks/EShot) | Windows/Linux 截图与录屏工具：整合区域/窗口捕获、图像标注、OCR、视觉搜索、上传、图片置顶、GIF/MP4 录制和多显示器高 DPI 支持。 | 英文 | MIT |
+| [SnapTray](https://github.com/victorfu/snap-tray) | Windows/macOS 截图标注与置顶工具：支持区域截图、箭头/形状/文字/马赛克标注、OCR、二维码识别、截图置顶和屏幕录制；提供托盘快捷操作。 | 英文（另有繁体中文译本） | MIT |
+| [Shotera](https://github.com/mosuzo-studio/Shotera) | Windows 截图工作流工具：支持滚动截图、图像标注与遮挡、桌面置顶、屏幕录制/GIF、离线 OCR、AI 抠图和橡皮擦，提供多显示器支持。 | 英文（另有简体中文译本） | 未知（未找到根目录 LICENSE 文件） |
+| [DesktopTools](https://github.com/vg2222/DesktopTools) | Windows 11 本地桌面效率工具箱：整合截图、录屏、演示、OCR、屏幕文字提取、快捷键和诊断工具，支持中文/日文离线 OCR、便携版及本地处理。 | 英文 | MIT |
+| [Tools3000](https://github.com/yuan278501381/Tools3000) | Windows 原生多功能效率工具箱：整合文件/应用搜索、剪贴板历史、文本扩展、窗口管理、Alt+Tab、文件对话框搜索、OCR、截图标注、录屏、GIF/WebP 导出、鼠标手势和照片查看器，支持 Windows 10/11/Server x64/ARM64。 | 英文（另有简体中文译本） | GPL-3.0 |
+
+注：Shotera 根目录未找到 LICENSE；Tools3000 与 DesktopTools 功能范围较广，第三方 OCR/AI/录屏依赖仍需逐项核查。
