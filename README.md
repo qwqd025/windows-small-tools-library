@@ -341,3 +341,8 @@
 | [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) | Windows 轻量源代码编辑器与记事本替代工具：支持多种编程语言语法高亮、标签页编辑、搜索替换、宏、插件和多语言文本处理。 | 英文 | GPL-3.0（含项目特别说明和例外条款） |
 
 注：Monitorian 与 AutoHotkey 根目录未找到 LICENSE；未知许可证仍标记待补充，不作为收录门槛。Notepad++ 的 GPLv3 许可含项目特别说明/例外条款。
+
+
+## 最终排序复核
+
+当日新增 101 个项目的排序复核结果：原始简体中文项目 **20** 个，HTML/Web 技术优先项目 **17** 个，其他 Windows 相关项目 **64** 个。已将 Electron、Tauri 和 Svelte/WebView 前端项目纳入 HTML/Web 优先级；原生 Windows 应用即使支持预览 HTML 文件，也不因此自动归入 Web 项目。
