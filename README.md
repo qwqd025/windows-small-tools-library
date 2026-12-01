@@ -145,3 +145,17 @@
 | [Clipboard History Manager](https://github.com/GrizziiBear/clipboard-history-manager) | Windows/macOS 桌面剪贴板历史管理器：本地保存最近50条唯一文本和图片记录，支持搜索、预览、删除、清空和重新复制，并提供 Electron Builder 打包。 | 英文 | MIT |
 
 注：TrayDir 根目录未找到 LICENSE；TinyVolumeMixer 的 README 表示 Release 包尚未发布；AJAZZ Battery Tray 仍为 beta；其余第三方依赖和数据授权尚未逐项核查的情况已标记待补充。
+
+
+## 2026-12-01 第四轮继续补充入库
+
+本轮实际新增 **4** 个项目；当日累计新增 **39 / 100**，仍差 **61** 个。本轮新增 1 个原始简体中文项目（lw.Web2App），并补充 Windows 屏幕批注、后台音频管理和 Flutter 屏幕文字提取组件。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [Inkeys](https://github.com/Alan-CRL/Inkeys) | Windows 屏幕批注与自由白板工具：支持桌面随写、PPT 演示标注、鼠标/触控/数位笔输入、智能绘图、掌托擦除和多图层批注；兼容 Windows 7 SP1 及以上。 | 英文（另有简体中文译本） | GPL-3.0 |
+| [lw.Web2App](https://github.com/lxw112190/lw.Web2App) | 网页应用打包工具：将 HTML、Vue、React、Vite 等网页产物或在线网址封装为 Windows 单文件桌面 EXE；无需目标电脑安装 Node.js、Rust、.NET 或 Electron，使用 WebView2 运行。 | 简体中文 | MIT |
+| [Rust Background Muter](https://github.com/cosmokud/rust-bg-muter) | Windows 10/11 后台应用自动静音工具：跟踪当前前台窗口，通过原生 WASAPI 自动静音非活动/未聚焦应用，只保留当前前台应用声音；支持托盘运行、便携版和安装包。 | 英文 | MIT |
+| [screen_text_extractor](https://github.com/lijy91-archives-repos/screen_text_extractor) | 跨平台屏幕文字提取 Flutter 插件：提供屏幕截图与 OCR 文字提取能力，README 列出 Linux、macOS 和 Windows 平台支持，并提供简体中文文档。 | 英文（另有简体中文译本） | MIT |
+
+注：screen_text_extractor 是 Flutter 开发插件而非独立 Windows EXE；Inkeys 默认 README 为英文，另提供简体中文译本；第三方依赖和素材授权尚未逐项核查的情况已标记待补充。
