@@ -326,3 +326,18 @@
 | [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | Windows 桌面外壳增强工具：恢复或切换 Windows 10 风格任务栏、开始菜单和 Alt+Tab，调整资源管理器及系统 UI 行为，支持 Intel/AMD x64 与 Snapdragon ARM64 安装包。 | 英文 | GPL-2.0 |
 
 注：QuickLook README 标注 GPLv3 但根目录未找到 LICENSE；TranslucentTB 根目录未找到 LICENSE；EarTrumpet LICENSE 附特定排除实体条款；ExplorerPatcher 会修改 Explorer/系统 UI，需注意版本兼容和恢复。
+
+
+## 2026-12-01 每日目标达成
+
+**当日实际新增 101 / 100 个项目，已达到每日目标。** 本轮新增 Monitorian、Open-Shell、AutoHotkey、Rufus 和 Notepad++，覆盖多显示器亮度、经典开始菜单、自动化热键、USB 启动盘制作和代码编辑。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [Monitorian](https://github.com/emoacht/Monitorian) | Windows 多显示器亮度控制工具：统一或分别调整内置/外接显示器亮度，支持环境光传感器、亮度与对比度范围配置、开机启动和 Winget/Microsoft Store 安装。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) | Windows 经典开始菜单与外壳增强工具：恢复经典样式开始菜单，提供 Windows 资源管理器工具栏和经典复制界面，支持 Windows 7/8/8.1/10/11 及 ARM 设备。 | 英文 | MIT |
+| [AutoHotkey](https://github.com/AutoHotkey/AutoHotkey) | Windows 自动化与热键脚本工具：使用专用脚本语言创建键盘快捷键、鼠标热键、窗口控制、文本替换和重复任务自动化脚本，支持 Win32 与 x64。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [Rufus](https://github.com/pbatard/rufus) | Windows 可启动 USB 制作与格式化工具：将 ISO 镜像写入 USB 设备，创建 Windows/Linux 安装盘，支持分区方案、文件系统、UEFI/BIOS 启动和多种系统镜像。 | 英文 | GPL-3.0 |
+| [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) | Windows 轻量源代码编辑器与记事本替代工具：支持多种编程语言语法高亮、标签页编辑、搜索替换、宏、插件和多语言文本处理。 | 英文 | GPL-3.0（含项目特别说明和例外条款） |
+
+注：Monitorian 与 AutoHotkey 根目录未找到 LICENSE；未知许可证仍标记待补充，不作为收录门槛。Notepad++ 的 GPLv3 许可含项目特别说明/例外条款。
