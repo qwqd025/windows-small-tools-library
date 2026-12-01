@@ -128,3 +128,20 @@
 | [Windows 11 CSS（w11CSS）](https://github.com/Laaouatni/w11CSS) | 基于原生 HTML、CSS 和 JavaScript 的 Windows 11 浏览器界面模拟项目，重现开始菜单、任务栏、小组件、窗口和桌面交互，可直接通过浏览器体验。 | 英文 | MIT |
 
 注：w11CSS 是浏览器中的 Windows 11 界面模拟，不是原生 Windows 安装应用；Meshhessen Client 面向 Meshtastic 设备；第三方依赖和素材授权尚未逐项核查的情况已标记待补充。
+
+
+## 2026-12-01 第三轮继续补充入库
+
+本轮实际新增 **7** 个项目；当日累计新增 **35 / 100**，仍差 **65** 个。本轮新增 1 个原始简体中文项目（PetPhrase），其余为 Windows 文件预览、剪贴板、音频、托盘及设备配套工具。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [PetPhrase](https://github.com/chengbuilds/PetPhrase) | Windows 桌宠与常用语管理器：桌宠悬浮在桌面，点击后弹出短语面板，可一键复制客服话术、快捷回复、邮件模板和代码片段；支持自定义桌宠与短语分组。 | 简体中文 | MIT |
+| [Rust Hover Preview](https://github.com/cosmokud/rust-hover-preview) | Windows 11 文件悬停预览工具：在资源管理器、打开/保存对话框和 Everything 搜索结果中悬停即可预览图片、视频、音频、PDF、Office 文档、代码、压缩包、字体和3D模型；支持空格键固定预览。 | 英文 | MIT |
+| [AJAZZ Battery Tray](https://github.com/iSentinel/AJAZZ-Battery-Tray) | AJAZZ AJ179 APEX 与 AJ159 APEX 无线鼠标电池托盘工具：显示电量与设备状态，支持多设备监测、独立轮询间隔、通知、诊断和本地电池 API。 | 英文 | MIT |
+| [TinyVolumeMixer](https://github.com/Marrkin/tiny-volume-mixer) | Windows 11 原生音量混合器：从系统托盘调整主输出音量和各应用独立音量，支持静音、关联滑块、横竖布局、浅色/深色/系统主题和快捷键。 | 葡萄牙语 | MIT |
+| [TrayDir](https://github.com/SamuelSVD/TrayDir) | Windows 系统托盘文件快捷入口：将文件、文件夹、虚拟文件夹和程序放入托盘菜单，通过拖放快速添加，支持自定义参数和快捷访问。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [vPaste](https://github.com/Loxonl/vPaste-desktop) | Windows/macOS 可视化剪贴板管理器：将文本、图片、链接、颜色和文件保存为可搜索卡片，支持预览、快捷键粘贴及本机历史记录管理。 | 英文（另有简体中文译本） | GPL-3.0-only |
+| [Clipboard History Manager](https://github.com/GrizziiBear/clipboard-history-manager) | Windows/macOS 桌面剪贴板历史管理器：本地保存最近50条唯一文本和图片记录，支持搜索、预览、删除、清空和重新复制，并提供 Electron Builder 打包。 | 英文 | MIT |
+
+注：TrayDir 根目录未找到 LICENSE；TinyVolumeMixer 的 README 表示 Release 包尚未发布；AJAZZ Battery Tray 仍为 beta；其余第三方依赖和数据授权尚未逐项核查的情况已标记待补充。
