@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "last_updated": "2026-12-01",
-  "daily_target": 20,
+  "daily_target": 100,
   "runs": [
     {
       "date": "2026-11-30",
@@ -874,6 +874,206 @@
         "获得明确范围后先核验遗留候选，再扩展新领域与查询并持续翻页，直到实际新增20个或出现客观执行限制"
       ],
       "write_status": "verified"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "incomplete_target_gap",
+      "repository": "qwqd025/windows-small-tools-library",
+      "branch": "main",
+      "target": 100,
+      "search_entry_points": [
+        "GitHub Repository Search"
+      ],
+      "queries": [
+        "windows desktop utility（第1页）",
+        "windows tool language:HTML（第1页）",
+        "windows desktop app language:TypeScript（第1页）",
+        "windows portable software tools（第1页）",
+        "windows desktop utility language:Python（第1页）",
+        "windows tool language:Go（第1页）"
+      ],
+      "candidate_ids_checked": [
+        184456251,
+        954711068,
+        1477304975,
+        418894931,
+        1477111002,
+        1477050447,
+        1247294654,
+        12213967,
+        1477061701,
+        985622082,
+        56352157,
+        1340959016,
+        91899067,
+        57047271,
+        1245256564,
+        500468552,
+        153810819,
+        1156994049,
+        847399731,
+        302243079,
+        872794371,
+        12135779,
+        1382304020,
+        366960103,
+        1147467565,
+        316651031,
+        296670815,
+        420105659
+      ],
+      "candidate_projects": [
+        {
+          "repository_id": 1247294654,
+          "repository": "Liset999/ZenDesktop",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 桌面增强组件",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 1245256564,
+          "repository": "Eynzof/Hermes-CN-Desktop",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "跨平台 Windows 桌面应用",
+          "windows_evidence_checked": true,
+          "license": "PolyForm Noncommercial 1.0.0"
+        },
+        {
+          "repository_id": 184456251,
+          "repository": "microsoft/PowerToys",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 桌面工具集合",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 954711068,
+          "repository": "limbo666/DesktopFramesPlus",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 桌面 GUI 工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 985622082,
+          "repository": "LenovoLegionToolkit-Team/LenovoLegionToolkit",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 硬件管理桌面应用",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 91899067,
+          "repository": "meowtec/imgo",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "跨平台桌面与浏览器工具",
+          "windows_evidence_checked": true,
+          "license": "未知（待补充）"
+        },
+        {
+          "repository_id": 418894931,
+          "repository": "alexmercerind/windows_taskbar",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 开发组件 / 插件",
+          "windows_evidence_checked": true,
+          "license": "未知（待补充）"
+        },
+        {
+          "repository_id": 153810819,
+          "repository": "ytmdesktop/ytmdesktop",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 桌面媒体应用",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 847399731,
+          "repository": "solidtime-io/solidtime-desktop",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "跨平台 Windows 桌面应用",
+          "windows_evidence_checked": true,
+          "license": "未知（待补充）"
+        },
+        {
+          "repository_id": 500468552,
+          "repository": "requestly/http-interceptor-desktop-app",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "跨平台桌面开发工具",
+          "windows_evidence_checked": true,
+          "license": "AGPL-3.0"
+        },
+        {
+          "repository_id": 12135779,
+          "repository": "coherentgraphics/cpdf-binaries",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 命令行工具",
+          "windows_evidence_checked": true,
+          "license": "AGPL-3.0（另提供商业授权）"
+        },
+        {
+          "repository_id": 1147467565,
+          "repository": "mr-r3b00t/windows_audit",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 安全脚本 / 工具",
+          "windows_evidence_checked": true,
+          "license": "未知（待补充）"
+        },
+        {
+          "repository_id": 420105659,
+          "repository": "INT2ECALL/WinSecTool",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 软件资源目录",
+          "windows_evidence_checked": true,
+          "license": "未知（待补充）"
+        }
+      ],
+      "metrics": {
+        "queries": 6,
+        "search_pages": 6,
+        "repository_metadata_checks": 27,
+        "readmes_examined": 14,
+        "projects_added": 13,
+        "original_simplified_chinese_added": 3,
+        "html_projects_added": 4,
+        "other_projects_added": 6,
+        "target": 100,
+        "target_gap": 87,
+        "duplicates_skipped": 0,
+        "unverified_candidates_not_added": 0
+      },
+      "next_actions": [
+        "继续从 HTML/JavaScript、C#/.NET、Python、Rust、Go、Qt 等方向搜索并翻页",
+        "补充项目 Stars、更新时间、许可证和 Fork 上游资料（均不作为收录门槛）",
+        "优先核验原始简体中文项目，其次 HTML/网页技术项目",
+        "继续追加，直到当日累计实际新增达到 100 或遇到客观运行限制"
+      ]
     }
   ]
 }
