@@ -959,7 +959,13 @@
         "Windows QuickShot F11 托盘截图（README/LICENSE核验）",
         "Windows Snow Shot 截图录屏 OCR（README/COPYRIGHT核验）",
         "Windows cclank QuickShot 截图标注拼接（README/LICENSE核验）",
-        "Windows Snipping OCR 离线中英文识别（README核验）"
+        "Windows Snipping OCR 离线中英文识别（README核验）",
+        "Windows Radeon Software Slimmer 驱动精简（README/LICENSE核验）",
+        "Lenovo Keyboard Backlight Windows 托盘背光（README核验）",
+        "Windows Hot Eject USB 安全弹出（README核验）",
+        "Windows HDD Cache Warmer 文件缓存预热（README核验）",
+        "Windows App Volume Keys 应用音量快捷键（README/LICENSE核验）",
+        "Windows Senior PowerShell 系统清理（README/LICENSE核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -1049,7 +1055,13 @@
         1302909149,
         939207877,
         1229923363,
-        538922136
+        538922136,
+        232455642,
+        1035647047,
+        134562577,
+        1312653610,
+        1300948329,
+        1278021191
       ],
       "candidate_projects": [
         {
@@ -1403,6 +1415,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1300948329,
+          "repository": "DopaLab/App-Volume-Keys",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 应用音量快捷键工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1347612926,
           "repository": "themuslimteam2002/WinLock-Project",
           "status": "added",
@@ -1543,6 +1565,26 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1312653610,
+          "repository": "smile-plzz/HDDCacheWarmer-windows-software",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 文件缓存预热工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 134562577,
+          "repository": "yemikudaisi/hot-eject",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows USB 安全弹出工具",
+          "windows_evidence_checked": true,
+          "license": "MIT（README 声明；根目录未找到 LICENSE 文件）"
+        },
+        {
           "repository_id": 694066978,
           "repository": "Alan-CRL/Inkeys",
           "status": "added",
@@ -1551,6 +1593,16 @@
           "project_type": "Windows 屏幕批注与白板工具",
           "windows_evidence_checked": true,
           "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 1035647047,
+          "repository": "SaltwaterC/KeyboardBacklightForLenovo",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 联想键盘背光控制工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
         },
         {
           "repository_id": 985622082,
@@ -1649,6 +1701,16 @@
           "original_language": "英文（另有简体中文译本）",
           "original_simplified_chinese": false,
           "project_type": "Windows 截图标注与OCR工具",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 232455642,
+          "repository": "GSDragoon/RadeonSoftwareSlimmer",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows AMD Radeon 驱动精简工具",
           "windows_evidence_checked": true,
           "license": "GPL-3.0"
         },
@@ -1783,6 +1845,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1278021191,
+          "repository": "denfry/WindowsCleaner",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 系统清理与维护工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1469371484,
           "repository": "vinny/windows-taskbar-audio",
           "status": "added",
@@ -1824,22 +1896,22 @@
         }
       ],
       "metrics": {
-        "queries": 75,
-        "search_pages": 77,
-        "repository_metadata_checks": 119,
-        "readmes_examined": 106,
-        "projects_added": 77,
+        "queries": 81,
+        "search_pages": 83,
+        "repository_metadata_checks": 125,
+        "readmes_examined": 112,
+        "projects_added": 83,
         "original_simplified_chinese_added": 20,
         "html_projects_added": 14,
-        "other_projects_added": 43,
+        "other_projects_added": 49,
         "target": 100,
-        "target_gap": 23,
+        "target_gap": 17,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 3
+        "latest_increment": 6
       },
       "next_actions": [
-        "继续从中文 Windows 截图、OCR、桌面工具、打印/硬件控制、音视频处理和 HTML/Web 应用方向扩展",
+        "继续从中文 Windows 桌面工具、系统维护、硬件控制、音量管理、磁盘工具和 HTML/Web 应用方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
