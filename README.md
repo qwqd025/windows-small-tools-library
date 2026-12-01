@@ -224,3 +224,17 @@
 | [PlainColor](https://github.com/ModuleArt/plain-color) | 跨平台轻量取色器与调色板工具：支持屏幕取色、颜色代码管理和调色板导入/导出，可导出 JSON、CSS/SASS 变量和 JavaScript 对象，提供 Windows EXE 下载。 | 英文 | GPL-3.0 |
 
 注：Windows Temp Cleaner 与 TempSweeper 根目录未找到 LICENSE；前者 README 说明源码尚未在 Windows 环境执行，删除操作不会进入回收站；Quick Color Picker 已过时，本轮归档其 README 推荐的新项目 PlainColor。
+
+
+## 2026-12-01 第九轮继续补充入库
+
+本轮实际新增 **4** 个项目；当日累计新增 **68 / 100**，仍差 **32** 个。本轮新增游戏配置、应用访问控制、快捷方式图标管理和文件整理工具。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [2plus Memory Tool](https://github.com/stupidstar9366-byte/2plus-memory-tool) | Windows《僵尸毁灭工程》客户端内存配置工具：备份、设置和恢复游戏启动器 Java 堆内存上限，支持 8–16 GB 预设、配置校验、自动备份和恢复。 | 英文/繁体中文说明 | MIT |
+| [AppGuardian for Windows](https://github.com/themuslimteam2002/WinLock-Project) | Windows 应用访问控制工具：可使用 Windows Hello 或 PIN/密码锁定指定应用、隐藏应用窗口，并通过 Windows Job Objects 限制应用 CPU 使用；数据本地保存，不依赖云服务。 | 英文 | MIT |
+| [SIR（Shortcut Icon Remover）](https://github.com/anes15/SAIR) | Windows 桌面快捷方式图标箭头管理工具：通过命令行修改 Windows 注册表，移除快捷方式箭头，并支持恢复系统默认图标样式和自动刷新 Explorer。 | 阿拉伯语/英文双语 | MIT |
+| [FileGuardian](https://github.com/ByteForge-Labs-Official/FileGuardian) | Windows 桌面文件整理与管理工具：提供文件自动整理、文件夹管理、快速扫描和 WPF 桌面界面，项目采用 C# 与 .NET 技术栈。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+
+注：FileGuardian 根目录未找到 LICENSE 且 README 内容较少；SIR 会修改 Windows 注册表并重启 Explorer；2plus Memory Tool 仅针对 Project Zomboid 客户端配置。
