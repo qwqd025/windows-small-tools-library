@@ -1071,8 +1071,8 @@
           "repository_id": 1266135511,
           "repository": "Tianyu199509/DeskBox",
           "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
           "project_type": "Windows 桌面整理应用",
           "windows_evidence_checked": true,
           "license": "GPL-3.0-only（另提供商业授权）"
@@ -1154,9 +1154,9 @@
         "repository_metadata_checks": 35,
         "readmes_examined": 22,
         "projects_added": 21,
-        "original_simplified_chinese_added": 7,
-        "html_projects_added": 9,
-        "other_projects_added": 5,
+        "original_simplified_chinese_added": 6,
+        "html_projects_added": 10,
+        "other_projects_added": 6,
         "target": 100,
         "target_gap": 79,
         "duplicates_skipped": 0,
@@ -1164,6 +1164,7 @@
         "latest_increment": 8
       },
       "next_actions": [
+        "DeskBox 的默认 README 为英文，简体中文文件属于译本，已按原始语言规则调整为普通优先级；后续按默认文档语言核验中文优先标签",
         "继续从中文 Windows 软件、HTML/CSS/JavaScript 桌面项目、Windows 原生工具、Python/Rust/Go/Qt 等方向搜索",
         "继续追加，直到当日累计实际新增达到 100 或遇到客观运行限制",
         "补充 Stars、更新时间、Fork 上游和第三方依赖信息；未知字段保留待补充，不作为收录门槛"
