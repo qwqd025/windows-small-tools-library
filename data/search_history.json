@@ -956,7 +956,10 @@
         "Windows Folder Remark Desktop.ini 文件夹备注（README/LICENSE核验）",
         "Windows Pointframe 屏幕捕获标注录制 MCP（README/LICENSE核验）",
         "Windows Multilingual Overlay Tesseract DeepL（README核验）",
-        "Windows QuickShot F11 托盘截图（README/LICENSE核验）"
+        "Windows QuickShot F11 托盘截图（README/LICENSE核验）",
+        "Windows Snow Shot 截图录屏 OCR（README/COPYRIGHT核验）",
+        "Windows cclank QuickShot 截图标注拼接（README/LICENSE核验）",
+        "Windows Snipping OCR 离线中英文识别（README核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -1043,7 +1046,10 @@
         52507650,
         1170499336,
         1449050947,
-        1302909149
+        1302909149,
+        939207877,
+        1229923363,
+        538922136
       ],
       "candidate_projects": [
         {
@@ -1637,6 +1643,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1229923363,
+          "repository": "cclank/quickshot",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 截图标注与OCR工具",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
           "repository_id": 1128359247,
           "repository": "cosmokud/rust-bg-muter",
           "status": "added",
@@ -1675,6 +1691,26 @@
           "project_type": "Windows 快捷方式图标管理工具",
           "windows_evidence_checked": true,
           "license": "MIT"
+        },
+        {
+          "repository_id": 538922136,
+          "repository": "sangyuxiaowu/Snipping_OCR",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 离线截图OCR工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 939207877,
+          "repository": "mg-chao/snow-shot",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 截图录屏与OCR工具",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0-or-later"
         },
         {
           "repository_id": 1466879829,
@@ -1788,22 +1824,22 @@
         }
       ],
       "metrics": {
-        "queries": 72,
-        "search_pages": 71,
-        "repository_metadata_checks": 112,
-        "readmes_examined": 99,
-        "projects_added": 74,
+        "queries": 75,
+        "search_pages": 77,
+        "repository_metadata_checks": 119,
+        "readmes_examined": 106,
+        "projects_added": 77,
         "original_simplified_chinese_added": 20,
         "html_projects_added": 14,
-        "other_projects_added": 40,
+        "other_projects_added": 43,
         "target": 100,
-        "target_gap": 26,
+        "target_gap": 23,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 6
+        "latest_increment": 3
       },
       "next_actions": [
-        "继续从中文 Windows OCR、截图标注、文件夹管理、Web 桌面界面、屏幕翻译和桌面自动化方向扩展",
+        "继续从中文 Windows 截图、OCR、桌面工具、打印/硬件控制、音视频处理和 HTML/Web 应用方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
