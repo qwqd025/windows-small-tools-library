@@ -178,3 +178,19 @@
 | [You2Bi](https://github.com/lhl1/You2Bi) | Windows YouTube 视频中文化与 Bilibili 投稿队列工具：下载视频、分离人声、语音识别、翻译、生成中文配音、混音和导出，支持频道监控、批量任务、断点续跑和投稿信息准备。 | 简体中文 | Apache-2.0 |
 
 注：USBLink、选读根目录未找到 LICENSE；Translation Flow 当前仓库默认分支为 codex/source-review-20261004；部分项目依赖云端 AI、语音模型或平台接口，第三方许可和数据处理边界需继续核查。
+
+
+## 2026-12-01 第六轮继续补充入库
+
+本轮实际新增 **6** 个项目；当日累计新增 **54 / 100**，仍差 **46** 个。本轮新增 1 个原始简体中文项目（TaskFolder），并补充窗口管理、任务栏音频、托盘图标和快速启动工具。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [TaskFolder](https://github.com/xzyl4303/TaskFolder) | Windows 11 任务栏文件夹收纳工具：使用 Rust 与原生 Win32 API，将多个独立文件夹固定到任务栏，支持应用分组、2×2 动态封面、拖放添加、排序、快捷启动和低内存运行。 | 简体中文 | MIT |
+| [Convenient Window](https://github.com/ximizhou/convenient_window_free) | Windows 11 窗口效率增强工具：支持窗口边缘隐藏、热区、鼠标手势、窗口布局、截图固定、窗口移动和调整大小，提供安装版与便携 ZIP。 | 英文（另有简体中文译本） | PolyForm Noncommercial 1.0.0 |
+| [Windows Taskbar Audio](https://github.com/vinny/windows-taskbar-audio) | Windows 11 任务栏音频控制工具：在任务栏显示主音量和当前输出设备，提供快速切换输出设备与逐应用音量混合器；支持 x64/ARM64 单文件运行和自动更新。 | 英文 | MIT |
+| [TrayReveal](https://github.com/TripleT3005/TrayReveal) | Windows 11 系统托盘图标显示工具：监视通知区域图标列表，可自动显示新托盘图标或按设置显示全部图标，并支持安装版、便携版和开机启动。 | 英文/德文双语 | MIT |
+| [BetterVolume](https://github.com/machintrucbidule/BetterVolume) | Windows 11 音量面板增强工具：从系统托盘快速切换音频输出设备、调节主音量和逐应用音量，提供与 Windows 11 风格一致的紧凑面板、主题和设备切换提示。 | 英文 | MIT |
+| [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | Windows 快速启动器与文件搜索工具：通过快捷键呼出搜索框，搜索文件、应用、设置和网页，支持 Everything 索引及社区插件扩展，提供安装版和便携版。 | 英文 | MIT |
+
+注：Convenient Window 使用 PolyForm Noncommercial 1.0.0 非商业许可；Flow Launcher 当前默认分支为 dev；其他第三方依赖和系统 API 行为仍需补充核查。
