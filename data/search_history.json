@@ -946,7 +946,11 @@
         "Windows 10/11 Modern Recycle Bin 回收站工具（README/LICENSE核验）",
         "Windows Temp Cleaner PowerShell 清理工具（README核验）",
         "Windows TempSweeper 临时文件清理（README核验）",
-        "Windows PlainColor Rust Tauri 取色器（README/LICENSE核验）"
+        "Windows PlainColor Rust Tauri 取色器（README/LICENSE核验）",
+        "Windows 2plus Memory Tool 游戏内存配置（README/LICENSE核验）",
+        "Windows AppGuardian 应用锁定隐藏与CPU限制（README/LICENSE核验）",
+        "Windows SIR Shortcut Icon Remover 注册表工具（README/LICENSE核验）",
+        "Windows FileGuardian WPF 文件管理（README核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -1023,7 +1027,11 @@
         1367443153,
         1397049629,
         1466879829,
-        882376371
+        882376371,
+        1415923700,
+        1347612926,
+        1224869072,
+        1297489872
       ],
       "candidate_projects": [
         {
@@ -1317,6 +1325,16 @@
           "license": "GPL-3.0-or-later"
         },
         {
+          "repository_id": 1415923700,
+          "repository": "stupidstar9366-byte/2plus-memory-tool",
+          "status": "added",
+          "original_language": "英文/繁体中文说明",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 游戏启动器内存配置工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1427267268,
           "repository": "gkstmdahr/4Dir",
           "status": "added",
@@ -1343,6 +1361,16 @@
           "original_language": "英文",
           "original_simplified_chinese": false,
           "project_type": "Windows 无线鼠标电池监控工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1347612926,
+          "repository": "themuslimteam2002/WinLock-Project",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 应用锁定与隐藏工具",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
@@ -1457,6 +1485,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1297489872,
+          "repository": "ByteForge-Labs-Official/FileGuardian",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 文件整理桌面应用",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
           "repository_id": 257526212,
           "repository": "Flow-Launcher/Flow.Launcher",
           "status": "added",
@@ -1567,6 +1605,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1224869072,
+          "repository": "anes15/SAIR",
+          "status": "added",
+          "original_language": "阿拉伯语/英文双语",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 快捷方式图标管理工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1466879829,
           "repository": "PantelisAndrianakis/TempSweeper",
           "status": "added",
@@ -1668,22 +1716,22 @@
         }
       ],
       "metrics": {
-        "queries": 62,
+        "queries": 66,
         "search_pages": 63,
-        "repository_metadata_checks": 99,
-        "readmes_examined": 86,
-        "projects_added": 64,
+        "repository_metadata_checks": 105,
+        "readmes_examined": 92,
+        "projects_added": 68,
         "original_simplified_chinese_added": 19,
         "html_projects_added": 13,
-        "other_projects_added": 32,
+        "other_projects_added": 36,
         "target": 100,
-        "target_gap": 36,
+        "target_gap": 32,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 5
+        "latest_increment": 4
       },
       "next_actions": [
-        "继续从中文 Windows 桌面工具、系统清理、文件预览、图片设计、音视频和 HTML/Web 桌面应用方向扩展",
+        "继续从中文 Windows 桌面工具、系统管理、文件整理、图标外观、游戏辅助和应用访问控制方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
