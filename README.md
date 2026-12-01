@@ -312,3 +312,17 @@
 | [Tools3000](https://github.com/yuan278501381/Tools3000) | Windows 原生多功能效率工具箱：整合文件/应用搜索、剪贴板历史、文本扩展、窗口管理、Alt+Tab、文件对话框搜索、OCR、截图标注、录屏、GIF/WebP 导出、鼠标手势和照片查看器，支持 Windows 10/11/Server x64/ARM64。 | 英文（另有简体中文译本） | GPL-3.0 |
 
 注：Shotera 根目录未找到 LICENSE；Tools3000 与 DesktopTools 功能范围较广，第三方 OCR/AI/录屏依赖仍需逐项核查。
+
+
+## 2026-12-01 第十五轮继续补充入库
+
+本轮实际新增 **4** 个项目；当日累计新增 **96 / 100**，仍差 **4** 个。本轮新增 QuickLook、EarTrumpet、TranslucentTB 和 ExplorerPatcher，覆盖文件快速预览、应用音量、任务栏透明和桌面外壳定制。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [QuickLook](https://github.com/QL-Win/QuickLook) | Windows 文件快速预览工具：在资源管理器选中文件后按空格键即可预览图片、PDF、Office 文档、视频、音频、代码、HTML、CSS、JSON 和压缩包等内容，并支持插件扩展。 | 英文 | GPL-3.0（README 徽章声明；根目录未找到 LICENSE 文件） |
+| [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) | Windows 独立应用音量控制工具：在系统托盘显示各应用音量，支持逐应用音量调节、输入/输出设备选择和音频路由管理，改进 Windows 默认音量混合器。 | 英文 | MIT（附特定排除实体条款） |
+| [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | Windows 10/11 任务栏透明与外观定制工具：提供透明、模糊、亚克力和不透明样式，支持按窗口最大化、开始菜单、搜索和时间线状态动态切换任务栏外观。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | Windows 桌面外壳增强工具：恢复或切换 Windows 10 风格任务栏、开始菜单和 Alt+Tab，调整资源管理器及系统 UI 行为，支持 Intel/AMD x64 与 Snapdragon ARM64 安装包。 | 英文 | GPL-2.0 |
+
+注：QuickLook README 标注 GPLv3 但根目录未找到 LICENSE；TranslucentTB 根目录未找到 LICENSE；EarTrumpet LICENSE 附特定排除实体条款；ExplorerPatcher 会修改 Explorer/系统 UI，需注意版本兼容和恢复。
