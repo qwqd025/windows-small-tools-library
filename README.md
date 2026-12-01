@@ -238,3 +238,19 @@
 | [FileGuardian](https://github.com/ByteForge-Labs-Official/FileGuardian) | Windows 桌面文件整理与管理工具：提供文件自动整理、文件夹管理、快速扫描和 WPF 桌面界面，项目采用 C# 与 .NET 技术栈。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
 
 注：FileGuardian 根目录未找到 LICENSE 且 README 内容较少；SIR 会修改 Windows 注册表并重启 Explorer；2plus Memory Tool 仅针对 Project Zomboid 客户端配置。
+
+
+## 2026-12-01 第十轮继续补充入库
+
+本轮实际新增 **6** 个项目；当日累计新增 **74 / 100**，仍差 **26** 个。本轮新增中文 OCR、HTML/Web 桌面模拟、文件夹备注、屏幕捕获标注、OCR 翻译和快捷截图工具。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | 中文离线 OCR 文字识别工具：支持截图识别、批量导入图片、二维码识别、文本复制与导出，提供命令行和 HTTP 接口，可通过多种 OCR 引擎处理图像文字。 | 简体中文 | MIT |
+| [Windows 11 Clone（浏览器版）](https://github.com/MANISH-DAS-19/Windows-11-clone) | 浏览器版 Windows 11 桌面界面模拟：使用 HTML、CSS 和 JavaScript 实现开始菜单、任务栏、系统托盘、时钟、小组件、通知和窗口最小化/最大化/关闭交互。 | 英文 | GPL-3.0 |
+| [Windows Folder Remark](https://github.com/piratf/windows-folder-remark) | Windows 文件夹备注工具：通过 Desktop.ini 为文件夹添加自定义备注/评论，支持查看和编辑备注、多语言字符、中文/英文界面及 EXE 命令行使用。 | 英文/简体中文双语 | MIT |
+| [Pointframe](https://github.com/dimitar-radenkov/Pointframe) | Windows 屏幕捕获、标注和录制工具：提供托盘桌面应用、CLI 和 MCP Server，可截屏、标注、录制并让 AI Agent 通过接口观察和操作桌面。 | 英文 | MIT |
+| [Multilingual Overlay](https://github.com/joeryuhei/multilingual-overlay) | Windows OCR 翻译悬浮层原型：捕获用户指定窗口，使用 Tesseract 在本机识别英文/日文文字，再调用 DeepL 翻译并将译文覆盖显示在目标窗口附近。 | 日文 | 未知（未找到根目录 LICENSE 文件） |
+| [QuickShot](https://github.com/venkey123456789/QuickShot) | Windows 系统托盘截图工具：按 F11 或点击托盘菜单即可保存屏幕截图，支持选择保存目录、记忆上次路径和 Windows x64 ZIP 便携运行。 | 英文 | MIT |
+
+注：Multilingual Overlay 根目录未找到 LICENSE 且 README 将其描述为原型；Pointframe 同时提供桌面应用、MCP Server 和 CLI；Windows 11 Clone 是浏览器 Web 项目，不是原生 Windows 软件。
