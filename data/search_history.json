@@ -974,7 +974,11 @@
         "Windows SnapTray Qt 截图标注置顶（README/LICENSE核验）",
         "Windows Shotera 截图OCR录屏（README核验）",
         "Windows DesktopTools 桌面效率工具箱（README/LICENSE核验）",
-        "Windows Tools3000 原生多功能效率工具箱（README/LICENSE核验）"
+        "Windows Tools3000 原生多功能效率工具箱（README/LICENSE核验）",
+        "Windows QuickLook 空格键多格式预览（README核验）",
+        "Windows EarTrumpet 应用音量混合器（README/LICENSE核验）",
+        "Windows TranslucentTB 任务栏透明（README核验）",
+        "Windows ExplorerPatcher 任务栏开始菜单增强（README/LICENSE核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -1079,7 +1083,11 @@
         1120436750,
         1299324984,
         1363119523,
-        1274193533
+        1274193533,
+        88064357,
+        38919702,
+        78483432,
+        394318710
       ],
       "candidate_projects": [
         {
@@ -1573,6 +1581,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 38919702,
+          "repository": "File-New-Project/EarTrumpet",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 独立应用音量控制工具",
+          "windows_evidence_checked": true,
+          "license": "MIT（附特定排除实体条款）"
+        },
+        {
           "repository_id": 1152111196,
           "repository": "Benoks/EShot",
           "status": "added",
@@ -1581,6 +1599,16 @@
           "project_type": "Windows 多功能截图与录屏工具",
           "windows_evidence_checked": true,
           "license": "MIT"
+        },
+        {
+          "repository_id": 394318710,
+          "repository": "valinet/ExplorerPatcher",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 桌面外壳增强工具",
+          "windows_evidence_checked": true,
+          "license": "GPL-2.0"
         },
         {
           "repository_id": 1402007503,
@@ -1753,6 +1781,16 @@
           "license": "GPL-3.0"
         },
         {
+          "repository_id": 88064357,
+          "repository": "QL-Win/QuickLook",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 多格式文件快速预览工具",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0（README 徽章声明；根目录未找到 LICENSE 文件）"
+        },
+        {
           "repository_id": 1302909149,
           "repository": "venkey123456789/QuickShot",
           "status": "added",
@@ -1893,6 +1931,16 @@
           "license": "GPL-3.0"
         },
         {
+          "repository_id": 78483432,
+          "repository": "TranslucentTB/TranslucentTB",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 任务栏透明定制工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
           "repository_id": 1423852275,
           "repository": "ipavlin98/traydex",
           "status": "added",
@@ -2004,24 +2052,24 @@
         }
       ],
       "metrics": {
-        "queries": 90,
-        "search_pages": 89,
-        "repository_metadata_checks": 134,
-        "readmes_examined": 130,
-        "projects_added": 92,
+        "queries": 94,
+        "search_pages": 95,
+        "repository_metadata_checks": 140,
+        "readmes_examined": 136,
+        "projects_added": 96,
         "original_simplified_chinese_added": 20,
         "html_projects_added": 15,
-        "other_projects_added": 57,
+        "other_projects_added": 61,
         "target": 100,
-        "target_gap": 8,
+        "target_gap": 4,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 5
+        "latest_increment": 4
       },
       "next_actions": [
-        "继续从中文 Windows 桌面工具、截图/录屏/OCR、桌面效率工具箱和 HTML/Web 封装方向扩展",
-        "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
-        "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
+        "继续补充至少 4 个经核验的 Windows 相关项目，达到每日新增 100 个目标",
+        "优先查找中文原生 Windows 工具、HTML/Web 桌面应用和未覆盖的系统实用工具",
+        "未知许可证或依赖审查信息标记待补充，不作为收录门槛"
       ]
     }
   ]
