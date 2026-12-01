@@ -969,7 +969,12 @@
         "Pake Windows HTML 网页桌面封装（README/LICENSE核验）",
         "Windows Virtual Desktop Helper 虚拟桌面工具（README核验）",
         "Windows iPrint Utility 热敏打印机软件（README/EUPL核验）",
-        "PowerShell MiniApps WinForms GUI 模板（README/LICENSE核验）"
+        "PowerShell MiniApps WinForms GUI 模板（README/LICENSE核验）",
+        "Windows EShot 截图标注OCR录屏（README/LICENSE核验）",
+        "Windows SnapTray Qt 截图标注置顶（README/LICENSE核验）",
+        "Windows Shotera 截图OCR录屏（README核验）",
+        "Windows DesktopTools 桌面效率工具箱（README/LICENSE核验）",
+        "Windows Tools3000 原生多功能效率工具箱（README/LICENSE核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -1069,7 +1074,12 @@
         551376520,
         561690379,
         443861755,
-        335978211
+        335978211,
+        1152111196,
+        1120436750,
+        1299324984,
+        1363119523,
+        1274193533
       ],
       "candidate_projects": [
         {
@@ -1543,12 +1553,32 @@
           "license": "未知（未找到根目录 LICENSE 文件）"
         },
         {
+          "repository_id": 1363119523,
+          "repository": "vg2222/DesktopTools",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 11 桌面效率工具箱",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1426035208,
           "repository": "ThomasDev-1/Eario",
           "status": "added",
           "original_language": "英文",
           "original_simplified_chinese": false,
           "project_type": "Windows 逐应用音频路由工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1152111196,
+          "repository": "Benoks/EShot",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 多功能截图与录屏工具",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
@@ -1783,12 +1813,32 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1299324984,
+          "repository": "mosuzo-studio/Shotera",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 截图与图像处理工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
           "repository_id": 1224869072,
           "repository": "anes15/SAIR",
           "status": "added",
           "original_language": "阿拉伯语/英文双语",
           "original_simplified_chinese": false,
           "project_type": "Windows 快捷方式图标管理工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1120436750,
+          "repository": "victorfu/snap-tray",
+          "status": "added",
+          "original_language": "英文（另有繁体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 截图标注与录屏工具",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
@@ -1831,6 +1881,16 @@
           "project_type": "Windows 应用音量混合器",
           "windows_evidence_checked": true,
           "license": "MIT"
+        },
+        {
+          "repository_id": 1274193533,
+          "repository": "yuan278501381/Tools3000",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 原生多功能效率工具箱",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
         },
         {
           "repository_id": 1423852275,
@@ -1944,22 +2004,22 @@
         }
       ],
       "metrics": {
-        "queries": 85,
+        "queries": 90,
         "search_pages": 89,
-        "repository_metadata_checks": 128,
-        "readmes_examined": 125,
-        "projects_added": 87,
+        "repository_metadata_checks": 134,
+        "readmes_examined": 130,
+        "projects_added": 92,
         "original_simplified_chinese_added": 20,
         "html_projects_added": 15,
-        "other_projects_added": 52,
+        "other_projects_added": 57,
         "target": 100,
-        "target_gap": 13,
+        "target_gap": 8,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 4
+        "latest_increment": 5
       },
       "next_actions": [
-        "继续从中文 Windows 桌面工具、HTML/Web 封装、虚拟桌面、打印机配套和 PowerShell 小工具方向扩展",
+        "继续从中文 Windows 桌面工具、截图/录屏/OCR、桌面效率工具箱和 HTML/Web 封装方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
