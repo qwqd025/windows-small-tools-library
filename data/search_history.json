@@ -950,7 +950,13 @@
         "Windows 2plus Memory Tool 游戏内存配置（README/LICENSE核验）",
         "Windows AppGuardian 应用锁定隐藏与CPU限制（README/LICENSE核验）",
         "Windows SIR Shortcut Icon Remover 注册表工具（README/LICENSE核验）",
-        "Windows FileGuardian WPF 文件管理（README核验）"
+        "Windows FileGuardian WPF 文件管理（README核验）",
+        "简体中文 Umi-OCR Windows OCR 文字识别（README/LICENSE核验）",
+        "Windows 11 Clone HTML/CSS/JavaScript 浏览器桌面（README/LICENSE核验）",
+        "Windows Folder Remark Desktop.ini 文件夹备注（README/LICENSE核验）",
+        "Windows Pointframe 屏幕捕获标注录制 MCP（README/LICENSE核验）",
+        "Windows Multilingual Overlay Tesseract DeepL（README核验）",
+        "Windows QuickShot F11 托盘截图（README/LICENSE核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -1031,7 +1037,13 @@
         1415923700,
         1347612926,
         1224869072,
-        1297489872
+        1297489872,
+        474839179,
+        829620690,
+        52507650,
+        1170499336,
+        1449050947,
+        1302909149
       ],
       "candidate_projects": [
         {
@@ -1155,6 +1167,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 474839179,
+          "repository": "hiroi-sora/Umi-OCR",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 离线 OCR 识别工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1364005243,
           "repository": "cinitdev/USBLink",
           "status": "added",
@@ -1273,6 +1295,16 @@
           "project_type": "Windows WebView 桌面封装工具",
           "windows_evidence_checked": true,
           "license": "MIT"
+        },
+        {
+          "repository_id": 829620690,
+          "repository": "MANISH-DAS-19/Windows-11-clone",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "HTML/Web Windows 11 桌面模拟",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
         },
         {
           "repository_id": 432506785,
@@ -1545,6 +1577,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1449050947,
+          "repository": "joeryuhei/multilingual-overlay",
+          "status": "added",
+          "original_language": "日文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows OCR 屏幕翻译原型",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
           "repository_id": 882376371,
           "repository": "ModuleArt/plain-color",
           "status": "added",
@@ -1553,6 +1595,16 @@
           "project_type": "Windows 跨平台取色器",
           "windows_evidence_checked": true,
           "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 1170499336,
+          "repository": "dimitar-radenkov/Pointframe",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 屏幕捕获标注与MCP工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
         },
         {
           "repository_id": 227230655,
@@ -1573,6 +1625,16 @@
           "project_type": "Windows 屏幕录制工具",
           "windows_evidence_checked": true,
           "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 1302909149,
+          "repository": "venkey123456789/QuickShot",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 托盘截图工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
         },
         {
           "repository_id": 1128359247,
@@ -1675,6 +1737,16 @@
           "license": "GPL-3.0-only"
         },
         {
+          "repository_id": 52507650,
+          "repository": "piratf/windows-folder-remark",
+          "status": "added",
+          "original_language": "英文/简体中文双语",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 文件夹备注命令行工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1469371484,
           "repository": "vinny/windows-taskbar-audio",
           "status": "added",
@@ -1716,22 +1788,22 @@
         }
       ],
       "metrics": {
-        "queries": 66,
-        "search_pages": 63,
-        "repository_metadata_checks": 105,
-        "readmes_examined": 92,
-        "projects_added": 68,
-        "original_simplified_chinese_added": 19,
-        "html_projects_added": 13,
-        "other_projects_added": 36,
+        "queries": 72,
+        "search_pages": 71,
+        "repository_metadata_checks": 112,
+        "readmes_examined": 99,
+        "projects_added": 74,
+        "original_simplified_chinese_added": 20,
+        "html_projects_added": 14,
+        "other_projects_added": 40,
         "target": 100,
-        "target_gap": 32,
+        "target_gap": 26,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 4
+        "latest_increment": 6
       },
       "next_actions": [
-        "继续从中文 Windows 桌面工具、系统管理、文件整理、图标外观、游戏辅助和应用访问控制方向扩展",
+        "继续从中文 Windows OCR、截图标注、文件夹管理、Web 桌面界面、屏幕翻译和桌面自动化方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
