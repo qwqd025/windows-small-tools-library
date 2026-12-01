@@ -159,3 +159,22 @@
 | [screen_text_extractor](https://github.com/lijy91-archives-repos/screen_text_extractor) | 跨平台屏幕文字提取 Flutter 插件：提供屏幕截图与 OCR 文字提取能力，README 列出 Linux、macOS 和 Windows 平台支持，并提供简体中文文档。 | 英文（另有简体中文译本） | MIT |
 
 注：screen_text_extractor 是 Flutter 开发插件而非独立 Windows EXE；Inkeys 默认 README 为英文，另提供简体中文译本；第三方依赖和素材授权尚未逐项核查的情况已标记待补充。
+
+
+## 2026-12-01 第五轮继续补充入库
+
+本轮实际新增 **9** 个项目；当日累计新增 **48 / 100**，仍差 **52** 个。本轮新增 8 个原始简体中文项目，另有 1 个英文/中文双语项目。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [USBLink](https://github.com/cinitdev/USBLink) | 中文 Windows USB/IP 设备共享工具：为 USB/IP 提供图形界面，内置 EasyTier 加密组网，可在电脑和 Android 模块间共享、连接远程 USB 设备，支持多设备来源和安装包升级。 | 简体中文 | 未知（未找到根目录 LICENSE 文件） |
+| [AI 搜索助手（AI Selection Assistant）](https://github.com/Lyrics-nju/ai-selection-assistant) | Windows 划词 AI 搜索助手：选中任意文本后点击悬浮按钮，选择讲解、总结、翻译、改写等模板，并将内容填入 DeepSeek、ChatGPT、Gemini、Claude、Kimi 等 AI 网站；支持知识卡片和历史管理。 | 英文/简体中文双语 | MIT |
+| [Translate Flow（日语字幕翻译工具）](https://github.com/zxdeID/j2c-subtitler) | 日语音视频字幕转录与翻译工具：批量导入日语音频/视频，使用 faster-whisper 或 openai-whisper 本地识别，调用兼容 API 翻译成简体中文，支持字幕预览和 SRT 导出。 | 简体中文 | MIT |
+| [NeteasePlaylistExporter](https://github.com/beiluoshimenxing/NeteasePlaylistExporter) | Windows 11 网易云音乐歌单元数据导出工具：扫码登录并读取可访问歌单，按原始顺序导出 CSV 和 JSON，保留歌曲元数据、缺失字段报告和导出校验信息。 | 简体中文 | MIT |
+| [选读（Xuandu）](https://github.com/mpbfx/xuandu) | Windows/macOS 划词朗读工具：选中任意应用中的文字即可调用火山引擎豆包 Seed TTS 生成语音并流式播放，内置99种中文音色，支持长文本分段、托盘控制和全局快捷键。 | 简体中文 | 未知（未找到根目录 LICENSE 文件） |
+| [翻译流（Translation Flow）](https://github.com/escaper74/translation-flow-open) | Windows 11 日语视频字幕翻译与画面处理工具：支持日语视频转录、中文字幕生成、去马、视频超分和观看美颜，支持批量添加、任务中断后续跑及成品预览。 | 简体中文 | Apache-2.0 |
+| [划词助手（Huaci Assistant）](https://github.com/ybhuang995-dev/huaci-assistant) | Windows 划词 AI 助手：在任意应用复制文字后弹出悬浮窗，支持翻译、解释、总结、追问、图片识别和联网搜索；可切换多种模式、管理历史并连接自选模型服务。 | 简体中文 | MIT |
+| [MT（Windows 桌面工具）](https://github.com/Hunlongyu/mt) | 中文 Windows 便携桌面工具箱：整合程序/文件/网址启动面板、剪贴板历史、鼠标手势和锁屏功能，提供单 EXE 免安装包，支持搜索、拖放、快捷键和分类管理。 | 简体中文 | MIT |
+| [You2Bi](https://github.com/lhl1/You2Bi) | Windows YouTube 视频中文化与 Bilibili 投稿队列工具：下载视频、分离人声、语音识别、翻译、生成中文配音、混音和导出，支持频道监控、批量任务、断点续跑和投稿信息准备。 | 简体中文 | Apache-2.0 |
+
+注：USBLink、选读根目录未找到 LICENSE；Translation Flow 当前仓库默认分支为 codex/source-review-20261004；部分项目依赖云端 AI、语音模型或平台接口，第三方许可和数据处理边界需继续核查。
