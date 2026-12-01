@@ -923,7 +923,20 @@
         "Windows 11 Translation Flow 视频字幕超分（README核验）",
         "Windows 划词助手 Huaci Assistant（README核验）",
         "Windows 中文桌面工具 Hunlongyu/mt（README核验）",
-        "Windows You2Bi 中文配音投稿队列（README核验）"
+        "Windows You2Bi 中文配音投稿队列（README核验）",
+        "Windows 11 Rust Win32 TaskFolder 任务栏文件夹（README/LICENSE核验）",
+        "Windows 11 Convenient Window 窗口管理（README/LICENSE核验）",
+        "Windows Taskbar Audio 任务栏音量控制（README/LICENSE核验）",
+        "Windows 11 TrayReveal 托盘图标管理（README/LICENSE核验）",
+        "Windows 11 BetterVolume 音量面板（README/LICENSE核验）",
+        "Windows Flow Launcher 快速启动器（README/LICENSE核验）",
+        "Windows 中文桌面工具搜索",
+        "Windows 11 Rust utility app search",
+        "Windows desktop app Go search",
+        "Windows desktop app C# search",
+        "Windows screenshot annotation app search",
+        "Windows file preview utility search",
+        "Windows audio utility tray app search"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -984,18 +997,44 @@
         1426383324,
         1313009952,
         1438263080,
-        1463841330
+        1463841330,
+        1467416298,
+        1318161506,
+        1469371484,
+        1440123333,
+        1462743122,
+        257526212
       ],
       "candidate_projects": [
         {
-          "repository_id": 1247294654,
-          "repository": "Liset999/ZenDesktop",
+          "repository_id": 1426383324,
+          "repository": "escaper74/translation-flow-open",
           "status": "added",
           "original_language": "简体中文",
           "original_simplified_chinese": true,
-          "project_type": "Windows 桌面增强组件",
+          "project_type": "Windows 视频字幕翻译与增强工具",
           "windows_evidence_checked": true,
-          "license": "GPL-3.0"
+          "license": "Apache-2.0"
+        },
+        {
+          "repository_id": 1313009952,
+          "repository": "ybhuang995-dev/huaci-assistant",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 划词 AI 助手",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1303011995,
+          "repository": "mpbfx/xuandu",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 划词语音朗读工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
         },
         {
           "repository_id": 1245256564,
@@ -1008,32 +1047,152 @@
           "license": "PolyForm Noncommercial 1.0.0"
         },
         {
-          "repository_id": 184456251,
-          "repository": "microsoft/PowerToys",
+          "repository_id": 1395853447,
+          "repository": "Yuch3nE/luciddesk",
           "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 桌面工具集合",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 桌面整理工具",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
         {
-          "repository_id": 954711068,
-          "repository": "limbo666/DesktopFramesPlus",
+          "repository_id": 1332949416,
+          "repository": "lxw112190/lw.Web2App",
           "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 桌面 GUI 工具",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows HTML/Web 单文件桌面打包工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1438263080,
+          "repository": "Hunlongyu/mt",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 单文件桌面效率工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1446897046,
+          "repository": "beiluoshimenxing/NeteasePlaylistExporter",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 网易云歌单数据导出工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1289381865,
+          "repository": "chengbuilds/PetPhrase",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 桌宠与短语管理工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1467416298,
+          "repository": "xzyl4303/TaskFolder",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 任务栏文件夹工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1319152789,
+          "repository": "YaoArmy/toolknit-desktop",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 本地多功能工具箱",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1246732913,
+          "repository": "zxdeID/j2c-subtitler",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 日语字幕转录翻译工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1364005243,
+          "repository": "cinitdev/USBLink",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows USB/IP 设备共享工具",
           "windows_evidence_checked": true,
           "license": "未知（未找到根目录 LICENSE 文件）"
         },
         {
-          "repository_id": 985622082,
-          "repository": "LenovoLegionToolkit-Team/LenovoLegionToolkit",
+          "repository_id": 1409660690,
+          "repository": "LingCore/WinShun",
           "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 硬件管理桌面应用",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 文件搜索与启动器",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 420105659,
+          "repository": "INT2ECALL/WinSecTool",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 软件资源目录",
+          "windows_evidence_checked": true,
+          "license": "未知（待补充）"
+        },
+        {
+          "repository_id": 1269796135,
+          "repository": "yasewang1337-svg/winutil-cn",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 系统维护工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1463841330,
+          "repository": "lhl1/You2Bi",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 视频中文配音与投稿工具",
+          "windows_evidence_checked": true,
+          "license": "Apache-2.0"
+        },
+        {
+          "repository_id": 1306929964,
+          "repository": "cloudxys/YouBoard",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 剪贴板管理工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1247294654,
+          "repository": "Liset999/ZenDesktop",
+          "status": "added",
+          "original_language": "简体中文",
+          "original_simplified_chinese": true,
+          "project_type": "Windows 桌面增强组件",
           "windows_evidence_checked": true,
           "license": "GPL-3.0"
         },
@@ -1048,24 +1207,14 @@
           "license": "未知（待补充）"
         },
         {
-          "repository_id": 418894931,
-          "repository": "alexmercerind/windows_taskbar",
+          "repository_id": 500468552,
+          "repository": "requestly/http-interceptor-desktop-app",
           "status": "added",
           "original_language": "英文",
           "original_simplified_chinese": false,
-          "project_type": "Windows 开发组件 / 插件",
+          "project_type": "跨平台桌面开发工具",
           "windows_evidence_checked": true,
-          "license": "未知（待补充）"
-        },
-        {
-          "repository_id": 153810819,
-          "repository": "ytmdesktop/ytmdesktop",
-          "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 桌面媒体应用",
-          "windows_evidence_checked": true,
-          "license": "GPL-3.0"
+          "license": "AGPL-3.0"
         },
         {
           "repository_id": 847399731,
@@ -1078,82 +1227,22 @@
           "license": "未知（待补充）"
         },
         {
-          "repository_id": 500468552,
-          "repository": "requestly/http-interceptor-desktop-app",
+          "repository_id": 1429482184,
+          "repository": "arijumadi/webview-shell",
           "status": "added",
           "original_language": "英文",
           "original_simplified_chinese": false,
-          "project_type": "跨平台桌面开发工具",
-          "windows_evidence_checked": true,
-          "license": "AGPL-3.0"
-        },
-        {
-          "repository_id": 12135779,
-          "repository": "coherentgraphics/cpdf-binaries",
-          "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 命令行工具",
-          "windows_evidence_checked": true,
-          "license": "AGPL-3.0（另提供商业授权）"
-        },
-        {
-          "repository_id": 1147467565,
-          "repository": "mr-r3b00t/windows_audit",
-          "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 安全脚本 / 工具",
-          "windows_evidence_checked": true,
-          "license": "未知（待补充）"
-        },
-        {
-          "repository_id": 420105659,
-          "repository": "INT2ECALL/WinSecTool",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 软件资源目录",
-          "windows_evidence_checked": true,
-          "license": "未知（待补充）"
-        },
-        {
-          "repository_id": 1266135511,
-          "repository": "Tianyu199509/DeskBox",
-          "status": "added",
-          "original_language": "英文（另有简体中文译本）",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 桌面整理应用",
-          "windows_evidence_checked": true,
-          "license": "GPL-3.0-only（另提供商业授权）"
-        },
-        {
-          "repository_id": 1409660690,
-          "repository": "LingCore/WinShun",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 文件搜索与启动器",
+          "project_type": "Windows WebView 桌面封装工具",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
         {
-          "repository_id": 1269796135,
-          "repository": "yasewang1337-svg/winutil-cn",
+          "repository_id": 432506785,
+          "repository": "Laaouatni/w11CSS",
           "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 系统维护工具",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1319152789,
-          "repository": "YaoArmy/toolknit-desktop",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 本地多功能工具箱",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "HTML/Web Windows 11 界面模拟",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
@@ -1178,14 +1267,14 @@
           "license": "未知（未找到根目录 LICENSE 文件）"
         },
         {
-          "repository_id": 1429482184,
-          "repository": "arijumadi/webview-shell",
+          "repository_id": 153810819,
+          "repository": "ytmdesktop/ytmdesktop",
           "status": "added",
           "original_language": "英文",
           "original_simplified_chinese": false,
-          "project_type": "Windows WebView 桌面封装工具",
+          "project_type": "Windows 桌面媒体应用",
           "windows_evidence_checked": true,
-          "license": "MIT"
+          "license": "GPL-3.0"
         },
         {
           "repository_id": 1322259865,
@@ -1198,26 +1287,6 @@
           "license": "GPL-3.0-or-later"
         },
         {
-          "repository_id": 1395853447,
-          "repository": "Yuch3nE/luciddesk",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 桌面整理工具",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1306929964,
-          "repository": "cloudxys/YouBoard",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 剪贴板管理工具",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
           "repository_id": 1427267268,
           "repository": "gkstmdahr/4Dir",
           "status": "added",
@@ -1228,62 +1297,12 @@
           "license": "GPL-3.0"
         },
         {
-          "repository_id": 1211187734,
-          "repository": "DiHard/CopyNote",
+          "repository_id": 1264174157,
+          "repository": "Lyrics-nju/ai-selection-assistant",
           "status": "added",
-          "original_language": "英文",
+          "original_language": "英文/简体中文双语",
           "original_simplified_chinese": false,
-          "project_type": "Windows 托盘文本片段工具",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1423852275,
-          "repository": "ipavlin98/traydex",
-          "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 拖放暂存工具",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1152714648,
-          "repository": "SMLunchen/mh_windowsclient",
-          "status": "added",
-          "original_language": "德文（附英文摘要）",
-          "original_simplified_chinese": false,
-          "project_type": "Windows Meshtastic 设备客户端",
-          "windows_evidence_checked": true,
-          "license": "GPL-3.0"
-        },
-        {
-          "repository_id": 432506785,
-          "repository": "Laaouatni/w11CSS",
-          "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "HTML/Web Windows 11 界面模拟",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1289381865,
-          "repository": "chengbuilds/PetPhrase",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 桌宠与短语管理工具",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1140310026,
-          "repository": "cosmokud/rust-hover-preview",
-          "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "Windows 文件悬停预览工具",
+          "project_type": "Windows 划词 AI 搜索工具",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
@@ -1298,12 +1317,172 @@
           "license": "MIT"
         },
         {
+          "repository_id": 1462743122,
+          "repository": "machintrucbidule/BetterVolume",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 11 音量面板增强工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1285166580,
+          "repository": "GrizziiBear/clipboard-history-manager",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 剪贴板历史管理器",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1318161506,
+          "repository": "ximizhou/convenient_window_free",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 窗口管理工具",
+          "windows_evidence_checked": true,
+          "license": "PolyForm Noncommercial 1.0.0"
+        },
+        {
+          "repository_id": 1211187734,
+          "repository": "DiHard/CopyNote",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 托盘文本片段工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 12135779,
+          "repository": "coherentgraphics/cpdf-binaries",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 命令行工具",
+          "windows_evidence_checked": true,
+          "license": "AGPL-3.0（另提供商业授权）"
+        },
+        {
+          "repository_id": 1266135511,
+          "repository": "Tianyu199509/DeskBox",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 桌面整理应用",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0-only（另提供商业授权）"
+        },
+        {
+          "repository_id": 954711068,
+          "repository": "limbo666/DesktopFramesPlus",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 桌面 GUI 工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 257526212,
+          "repository": "Flow-Launcher/Flow.Launcher",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 快速启动器",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 694066978,
+          "repository": "Alan-CRL/Inkeys",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 屏幕批注与白板工具",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 985622082,
+          "repository": "LenovoLegionToolkit-Team/LenovoLegionToolkit",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 硬件管理桌面应用",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 1152714648,
+          "repository": "SMLunchen/mh_windowsclient",
+          "status": "added",
+          "original_language": "德文（附英文摘要）",
+          "original_simplified_chinese": false,
+          "project_type": "Windows Meshtastic 设备客户端",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 184456251,
+          "repository": "microsoft/PowerToys",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 桌面工具集合",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1128359247,
+          "repository": "cosmokud/rust-bg-muter",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 后台应用自动静音工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1140310026,
+          "repository": "cosmokud/rust-hover-preview",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 文件悬停预览工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 388807866,
+          "repository": "lijy91-archives-repos/screen_text_extractor",
+          "status": "added",
+          "original_language": "英文（另有简体中文译本）",
+          "original_simplified_chinese": false,
+          "project_type": "Flutter Windows 屏幕文字提取插件",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1451239673,
           "repository": "Marrkin/tiny-volume-mixer",
           "status": "added",
           "original_language": "葡萄牙语",
           "original_simplified_chinese": false,
           "project_type": "Windows 应用音量混合器",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
+          "repository_id": 1423852275,
+          "repository": "ipavlin98/traydex",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 拖放暂存工具",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
@@ -1318,6 +1497,16 @@
           "license": "未知（未找到根目录 LICENSE 文件）"
         },
         {
+          "repository_id": 1440123333,
+          "repository": "TripleT3005/TrayReveal",
+          "status": "added",
+          "original_language": "英文/德文双语",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 11 系统托盘管理工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
+        },
+        {
           "repository_id": 1286830182,
           "repository": "Loxonl/vPaste-desktop",
           "status": "added",
@@ -1328,123 +1517,53 @@
           "license": "GPL-3.0-only"
         },
         {
-          "repository_id": 1285166580,
-          "repository": "GrizziiBear/clipboard-history-manager",
+          "repository_id": 1469371484,
+          "repository": "vinny/windows-taskbar-audio",
           "status": "added",
           "original_language": "英文",
           "original_simplified_chinese": false,
-          "project_type": "Windows 剪贴板历史管理器",
+          "project_type": "Windows 任务栏音量与输出设备工具",
           "windows_evidence_checked": true,
           "license": "MIT"
         },
         {
-          "repository_id": 1364005243,
-          "repository": "cinitdev/USBLink",
+          "repository_id": 1147467565,
+          "repository": "mr-r3b00t/windows_audit",
           "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows USB/IP 设备共享工具",
-          "windows_evidence_checked": true,
-          "license": "未知（未找到根目录 LICENSE 文件）"
-        },
-        {
-          "repository_id": 1264174157,
-          "repository": "Lyrics-nju/ai-selection-assistant",
-          "status": "added",
-          "original_language": "英文/简体中文双语",
+          "original_language": "英文",
           "original_simplified_chinese": false,
-          "project_type": "Windows 划词 AI 搜索工具",
+          "project_type": "Windows 安全脚本 / 工具",
           "windows_evidence_checked": true,
-          "license": "MIT"
+          "license": "未知（待补充）"
         },
         {
-          "repository_id": 1246732913,
-          "repository": "zxdeID/j2c-subtitler",
+          "repository_id": 418894931,
+          "repository": "alexmercerind/windows_taskbar",
           "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 日语字幕转录翻译工具",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 开发组件 / 插件",
           "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1446897046,
-          "repository": "beiluoshimenxing/NeteasePlaylistExporter",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 网易云歌单数据导出工具",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1303011995,
-          "repository": "mpbfx/xuandu",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 划词语音朗读工具",
-          "windows_evidence_checked": true,
-          "license": "未知（未找到根目录 LICENSE 文件）"
-        },
-        {
-          "repository_id": 1426383324,
-          "repository": "escaper74/translation-flow-open",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 视频字幕翻译与增强工具",
-          "windows_evidence_checked": true,
-          "license": "Apache-2.0"
-        },
-        {
-          "repository_id": 1313009952,
-          "repository": "ybhuang995-dev/huaci-assistant",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 划词 AI 助手",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1438263080,
-          "repository": "Hunlongyu/mt",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 单文件桌面效率工具",
-          "windows_evidence_checked": true,
-          "license": "MIT"
-        },
-        {
-          "repository_id": 1463841330,
-          "repository": "lhl1/You2Bi",
-          "status": "added",
-          "original_language": "简体中文",
-          "original_simplified_chinese": true,
-          "project_type": "Windows 视频中文配音与投稿工具",
-          "windows_evidence_checked": true,
-          "license": "Apache-2.0"
+          "license": "未知（待补充）"
         }
       ],
       "metrics": {
-        "queries": 85,
-        "search_pages": 55,
-        "repository_metadata_checks": 82,
-        "readmes_examined": 68,
-        "projects_added": 48,
-        "original_simplified_chinese_added": 18,
+        "queries": 52,
+        "search_pages": 63,
+        "repository_metadata_checks": 88,
+        "readmes_examined": 74,
+        "projects_added": 54,
+        "original_simplified_chinese_added": 19,
         "html_projects_added": 12,
-        "other_projects_added": 18,
+        "other_projects_added": 23,
         "target": 100,
-        "target_gap": 52,
+        "target_gap": 46,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 9
+        "latest_increment": 6
       },
       "next_actions": [
-        "继续从中文 Windows 桌面效率工具、视频/字幕/音频工具、系统组件、HTML/Web 封装和开发工具方向扩展",
+        "继续从中文 Windows 桌面效率工具、窗口管理、任务栏、音频控制、文件管理和 HTML/Web 封装方向扩展",
         "候选项目须先核验 Windows 相关证据和仓库唯一性；未知许可证或依赖审查信息标记待补充，不作为收录门槛",
         "持续追加，直至当日实际新增达到 100 或遇到客观运行限制"
       ]
