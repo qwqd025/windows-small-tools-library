@@ -209,3 +209,18 @@
 | [AutoAudioSwitch](https://github.com/kimchiJJaguri/AutoAudioSwitch) | Windows 托盘音频输出切换工具：点击托盘图标即可轮换下一个输出设备，右键选择指定设备，并支持全局快捷键和自定义快捷键。 | 英文 | MIT（README 徽章声明；根目录未找到 LICENSE 文件） |
 
 注：AutoAudioSwitch README 有 MIT 徽章，但根目录未找到 LICENSE 原文；Eario 使用未公开的 Windows 内部音频策略接口；第三方组件许可待补充。
+
+
+## 2026-12-01 第八轮继续补充入库
+
+本轮实际新增 **5** 个项目；当日累计新增 **64 / 100**，仍差 **36** 个。本轮新增多格式文件预览、HTML/CSS/WebView2 回收站界面、临时文件清理和跨平台取色工具。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [CursorPeek](https://github.com/lownamlee/CursorPeek) | Windows 10/11 原生文件快速预览工具：在资源管理器中快速预览图片、视频、音频、PDF、Office 文档、代码、HTML/CSS/JavaScript、压缩包和字体等文件，无需打开独立应用。 | 英文 | MIT OR Apache-2.0 |
+| [Modern Recycle Bin](https://github.com/Dannyzzy/Modern-Recycle-Bin) | Windows 10/11 现代回收站界面：使用 HTML/CSS 和 WebView2 构建 Windows 11 风格窗口，支持搜索/筛选、文件预览、恢复到任意位置、复制文件和批量管理。 | 英文（另有简体中文译本） | MIT |
+| [Windows Temp Cleaner](https://github.com/VihangaThathsara/windows-temp-cleaner) | Windows 临时文件清理 PowerShell 工具：扫描当前用户临时目录中的旧文件，默认先预览并显示待清理内容，用户确认后才删除；支持年龄阈值、WhatIf 和批处理启动器。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [TempSweeper](https://github.com/PantelisAndrianakis/TempSweeper) | Windows 临时文件夹清理桌面工具：按文件最后修改时间筛选旧文件，默认保留最近14天内容，先预览可释放空间，再由用户确认永久删除符合条件的文件和空目录。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [PlainColor](https://github.com/ModuleArt/plain-color) | 跨平台轻量取色器与调色板工具：支持屏幕取色、颜色代码管理和调色板导入/导出，可导出 JSON、CSS/SASS 变量和 JavaScript 对象，提供 Windows EXE 下载。 | 英文 | GPL-3.0 |
+
+注：Windows Temp Cleaner 与 TempSweeper 根目录未找到 LICENSE；前者 README 说明源码尚未在 Windows 环境执行，删除操作不会进入回收站；Quick Color Picker 已过时，本轮归档其 README 推荐的新项目 PlainColor。
