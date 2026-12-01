@@ -254,3 +254,16 @@
 | [QuickShot](https://github.com/venkey123456789/QuickShot) | Windows 系统托盘截图工具：按 F11 或点击托盘菜单即可保存屏幕截图，支持选择保存目录、记忆上次路径和 Windows x64 ZIP 便携运行。 | 英文 | MIT |
 
 注：Multilingual Overlay 根目录未找到 LICENSE 且 README 将其描述为原型；Pointframe 同时提供桌面应用、MCP Server 和 CLI；Windows 11 Clone 是浏览器 Web 项目，不是原生 Windows 软件。
+
+
+## 2026-12-01 第十一轮继续补充入库
+
+本轮实际新增 **3** 个项目；当日累计新增 **77 / 100**，仍差 **23** 个。本轮新增 Snow Shot、QuickShot 截图标注版和 Snipping OCR，覆盖截图、录屏、OCR 与剪贴板图片识别。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [Snow Shot](https://github.com/mg-chao/snow-shot) | Windows/macOS 截图与屏幕录制工具：支持滚动截图、图像标注、OCR 文字提取、屏幕录制、置顶图片/剪贴板内容和屏幕内容固定，提供 Windows x64/ARM64 安装版与便携版。 | 英文（另有简体中文译本） | GPL-3.0-or-later |
+| [QuickShot（截图标注版）](https://github.com/cclank/quickshot) | Windows/macOS 本地截图与标注工具：支持窗口/区域捕获、截图标注、美化、长图拼接和本机 OCR 文字提取；提供 Windows 10/11 x64 安装包。 | 英文（另有简体中文译本） | GPL-3.0 |
+| [Snipping OCR](https://github.com/sangyuxiaowu/Snipping_OCR) | Windows 离线截图 OCR 工具：调用系统截图功能捕获图像，使用 SimdPaddleOCR 与 PP-OCRv6 tiny 模型识别中英文，支持剪贴板图片和离线识别。 | 英文（另有简体中文译本） | 未知（未找到根目录 LICENSE 文件） |
+
+注：Snipping OCR 根目录未找到 LICENSE；Snow Shot README 许可徽章标注 GPL-3.0-or-later；cclank/quickshot 与 venkey123456789/QuickShot 是两个不同仓库。
