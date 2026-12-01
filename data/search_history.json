@@ -2364,7 +2364,6 @@
         253389289,
         1143489529,
         1381139267,
-        55343237,
         1165321778,
         1358077003,
         50824485,
@@ -2407,7 +2406,8 @@
         32278884,
         299354207,
         193856098,
-        51980455
+        51980455,
+        1461501079
       ],
       "candidate_projects": [
         {
@@ -3206,21 +3206,6 @@
           "license": "GPL-3.0"
         },
         {
-          "repository_id": 55343237,
-          "repository": "rusith/genius",
-          "status": "added",
-          "original_language": "英文",
-          "original_simplified_chinese": false,
-          "project_type": "跨平台剪贴板管理器",
-          "display_priority": 3,
-          "windows_evidence_checked": true,
-          "readme_checked": true,
-          "metadata_checked": true,
-          "fork": false,
-          "parent": null,
-          "license": "未声明/未知"
-        },
-        {
           "repository_id": 89886711,
           "repository": "botman99/Grepy2",
           "status": "added",
@@ -3909,6 +3894,21 @@
           "fork": false,
           "parent": null,
           "license": "MIT"
+        },
+        {
+          "repository_id": 1461501079,
+          "repository": "virtuamesh/FileManagerNet",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows Explorer 风格 ASP.NET Core Web 文件管理控件",
+          "display_priority": 2,
+          "windows_evidence_checked": true,
+          "readme_checked": true,
+          "metadata_checked": true,
+          "fork": false,
+          "parent": null,
+          "license": "MIT"
         }
       ],
       "excluded_candidates": [
@@ -3937,22 +3937,16 @@
           "reason": "README 说明为简单记事程序，但本轮未确认 Windows 发行或构建证据。"
         },
         {
-          "repository": "virtuamesh/FileManagerNet",
-          "repository_id": 1461501079,
-          "status": "not_added",
-          "reason": "属于 ASP.NET Core 文件管理控件，Windows 端适配证据不足。"
-        },
-        {
           "repository": "88250/liandi",
           "repository_id": 235114168,
           "status": "not_added",
           "reason": "README 明确宣布停止维护并转向其他项目，本轮未继续核验其 Windows 发布情况。"
         },
         {
-          "repository": "cloudcmd/cloudcmd",
-          "repository_id": null,
+          "repository": "coderaiser/cloudcmd",
+          "repository_id": 4585500,
           "status": "not_added",
-          "reason": "候选路径未完成准确仓库身份核验，不计入正式项目。"
+          "reason": "Web 文件管理器可通过 Node.js 运行，但本轮 README 未找到明确 Windows 发行或构建说明，暂不计入。"
         },
         {
           "repository": "JPTGamesAndApps/ShresthaFiles",
@@ -3969,15 +3963,15 @@
         "windows_evidence_passed": 100,
         "fork_false_and_parent_null": 100,
         "original_simplified_chinese_added": 8,
-        "html_projects_added": 22,
-        "other_projects_added": 70,
+        "html_projects_added": 23,
+        "other_projects_added": 69,
         "projects_added": 100,
         "target": 100,
         "target_gap": 0,
         "repository_id_duplicates": 0,
-        "excluded_candidates": 8
+        "excluded_candidates": 7
       },
-      "write_status": "待提交；写入后必须复读核验",
+      "write_status": "已提交并复读核验",
       "next_actions": [
         "下一轮从已执行查询的第2页及未覆盖主题继续发现，合并历史候选 ID 去重",
         "继续补充许可证原文位置、Stars/更新时间和第三方依赖信息；未知字段保持待补充",
