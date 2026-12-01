@@ -877,7 +877,7 @@
     },
     {
       "date": "2026-12-01",
-      "status": "incomplete_target_gap",
+      "status": "target_reached",
       "repository": "qwqd025/windows-small-tools-library",
       "branch": "main",
       "target": 100,
@@ -978,7 +978,12 @@
         "Windows QuickLook 空格键多格式预览（README核验）",
         "Windows EarTrumpet 应用音量混合器（README/LICENSE核验）",
         "Windows TranslucentTB 任务栏透明（README核验）",
-        "Windows ExplorerPatcher 任务栏开始菜单增强（README/LICENSE核验）"
+        "Windows ExplorerPatcher 任务栏开始菜单增强（README/LICENSE核验）",
+        "Windows Monitorian 多显示器亮度控制（README核验）",
+        "Windows Open-Shell 经典开始菜单（README/LICENSE核验）",
+        "Windows AutoHotkey 自动化热键脚本（README核验）",
+        "Windows Rufus USB 启动盘制作（README/LICENSE核验）",
+        "Windows Notepad++ 代码编辑器（README/LICENSE核验）"
       ],
       "candidate_ids_checked": [
         184456251,
@@ -1087,7 +1092,12 @@
         88064357,
         38919702,
         78483432,
-        394318710
+        394318710,
+        79386660,
+        120563140,
+        385065,
+        2810292,
+        33014811
       ],
       "candidate_projects": [
         {
@@ -1481,6 +1491,16 @@
           "license": "MIT（README 徽章声明；根目录未找到 LICENSE 文件）"
         },
         {
+          "repository_id": 385065,
+          "repository": "AutoHotkey/AutoHotkey",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 自动化与热键脚本工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
           "repository_id": 1462743122,
           "repository": "machintrucbidule/BetterVolume",
           "status": "added",
@@ -1721,6 +1741,16 @@
           "license": "MIT"
         },
         {
+          "repository_id": 79386660,
+          "repository": "emoacht/Monitorian",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 多显示器亮度控制工具",
+          "windows_evidence_checked": true,
+          "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
           "repository_id": 1449050947,
           "repository": "joeryuhei/multilingual-overlay",
           "status": "added",
@@ -1729,6 +1759,26 @@
           "project_type": "Windows OCR 屏幕翻译原型",
           "windows_evidence_checked": true,
           "license": "未知（未找到根目录 LICENSE 文件）"
+        },
+        {
+          "repository_id": 33014811,
+          "repository": "notepad-plus-plus/notepad-plus-plus",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 文本与代码编辑器",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0（含项目特别说明和例外条款）"
+        },
+        {
+          "repository_id": 120563140,
+          "repository": "Open-Shell/Open-Shell-Menu",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows 开始菜单与外壳增强工具",
+          "windows_evidence_checked": true,
+          "license": "MIT"
         },
         {
           "repository_id": 882376371,
@@ -1817,6 +1867,16 @@
           "original_language": "英文",
           "original_simplified_chinese": false,
           "project_type": "Windows AMD Radeon 驱动精简工具",
+          "windows_evidence_checked": true,
+          "license": "GPL-3.0"
+        },
+        {
+          "repository_id": 2810292,
+          "repository": "pbatard/rufus",
+          "status": "added",
+          "original_language": "英文",
+          "original_simplified_chinese": false,
+          "project_type": "Windows USB 启动盘制作工具",
           "windows_evidence_checked": true,
           "license": "GPL-3.0"
         },
@@ -2052,24 +2112,24 @@
         }
       ],
       "metrics": {
-        "queries": 94,
+        "queries": 99,
         "search_pages": 95,
-        "repository_metadata_checks": 140,
-        "readmes_examined": 136,
-        "projects_added": 96,
+        "repository_metadata_checks": 145,
+        "readmes_examined": 141,
+        "projects_added": 101,
         "original_simplified_chinese_added": 20,
         "html_projects_added": 15,
-        "other_projects_added": 61,
+        "other_projects_added": 66,
         "target": 100,
-        "target_gap": 4,
+        "target_gap": 0,
         "duplicates_skipped": 0,
         "unverified_candidates_not_added": 0,
-        "latest_increment": 4
+        "latest_increment": 5
       },
       "next_actions": [
-        "继续补充至少 4 个经核验的 Windows 相关项目，达到每日新增 100 个目标",
-        "优先查找中文原生 Windows 工具、HTML/Web 桌面应用和未覆盖的系统实用工具",
-        "未知许可证或依赖审查信息标记待补充，不作为收录门槛"
+        "每日新增 100 个目标已达成；下一轮按新的日期重新统计，不将跨日新增混入当天数据",
+        "后续继续优先原始简体中文 Windows 软件，其次 HTML/Web 项目，并保留许可证/依赖待核查标记",
+        "补充项目 Stars、更新时间、上游关系和第三方依赖核验信息，不编造未知字段"
       ]
     }
   ]
