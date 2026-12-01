@@ -283,3 +283,17 @@
 | [Windows Senior](https://github.com/denfry/WindowsCleaner) | Windows 10/11 系统维护工具：提供磁盘清理、隐私与性能调整、健康检查和修复，包含约110项清理任务，并以 PowerShell 构建桌面界面和安装程序。 | 英文 | MIT |
 
 注：Keyboard Backlight for Lenovo 与 HDD Cache Warmer 根目录未找到 LICENSE；HDD Cache Warmer README 说明尚未在 Windows 环境编译或运行；Hot Eject README 声明 MIT，但未找到根目录 LICENSE 原文。
+
+
+## 2026-12-01 第十三轮继续补充入库
+
+本轮实际新增 **4** 个项目；当日累计新增 **87 / 100**，仍差 **13** 个。本轮新增网页转桌面封装、Windows 虚拟桌面、热敏打印机配套和 PowerShell WinForms GUI 模板。
+
+| 项目 | 功能介绍 | 原始语言 | 主体许可证 |
+|---|---|---|---|
+| [Pake](https://github.com/tw93/Pake) | 网页转桌面应用工具：通过命令行将网站封装为轻量桌面应用，支持 Windows/macOS/Linux，提供快捷键、沉浸式窗口、拖放和样式定制，并有桌面图形界面。 | 英文（另有简体中文译本） | GPL-3.0 |
+| [Windows Virtual Desktop Helper](https://github.com/dankrusi/WindowsVirtualDesktopHelper) | Windows 11 虚拟桌面增强工具：以轻量系统托盘应用显示当前虚拟桌面状态，补充桌面切换提示和快捷控制，并在 Windows Explorer 重启后自动恢复运行。 | 英文 | 未知（未找到根目录 LICENSE 文件） |
+| [iPrint Utility](https://github.com/Mywk/iPrintUtility) | Windows 便携迷你热敏打印机配套工具：为 GB01 等便携热敏打印机提供桌面控制界面，支持连接设备、打印内容和设备状态管理。 | 英文 | EUPL-1.2 |
+| [PowerShell MiniApps](https://github.com/HerbsRy-Cyber/PowerShellMiniApps) | PowerShell WinForms 小应用模板：通过单个 PowerShell 脚本生成专业桌面 GUI，提供复选框、按钮和操作选择界面，可用于快速构建 Windows 清理和维护类小工具。 | 英文 | MIT |
+
+注：Windows Virtual Desktop Helper 根目录未找到 LICENSE；iPrint Utility 使用 EUPL-1.2；PowerShell MiniApps 是 GUI 开发模板而非单一终端用户工具。
